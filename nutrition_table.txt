@@ -1,41 +1,41 @@
 #  | Meal                                                                             | Calories | Carbs  | Fat    | Protein | Spice  | Sodium | Fiber
 ---+----------------------------------------------------------------------------------+----------+--------+--------+---------+--------+--------+------
-1  | Chicken 65                                                                       | 790Kcal  | 101g   | 21g    | 45g     | Medium | -      | -    
-2  | Lamb Biryani                                                                     | 840Kcal  | 70g    | 38g    | 50g     | Medium | -      | -    
-3  | Chicken Shawarma with Mediterranean Veg and Harissa Date Sauce                   | 600Kcal  | 53g    | 24g    | 44g     | Medium | 660mg  | 10g  
-4  | Butter Chicken                                                                   | 780Kcal  | 60g    | 34.48g | 56.57g  | Medium | -      | -    
-5  | Chicken Shawarma Plate                                                           | 743Kcal  | 62g    | 33.08g | 49.48g  | Mild   | -      | -    
-6  | Kabsa Chicken with Rice                                                          | 730Kcal  | 87g    | 19g    | 53g     | Mild   | -      | -    
-7  | Sweet and Spicy Korean Beef Bulgogi with Sautéed Bok Choy and Garlic Soy Noodles | 340Kcal  | 13g    | 14g    | 35g     | Mild   | 670mg  | 5g   
-8  | Nando's Chicken with Peri Rice and Coleslaw                                      | 865Kcal  | 72g    | 46g    | 36g     | Medium | -      | -    
-9  | Beef Adana Kebab with Tomato Bulgur Pilaf                                        | 571Kcal  | 48.41g | 30g    | 27g     | Medium | -      | -    
-10 | Mongolian Beef with Jasmine Rice                                                 | 600Kcal  | 65g    | 20g    | 33g     | Medium | -      | -    
-11 | Fajita Stuffed Chicken with Broccolini                                           | 816Kcal  | 41g    | 53.5g  | 42g     | Mild   | -      | -    
-12 | Garlic Shrimp with Cheesy Pasta                                                  | 804Kcal  | 82.8g  | 33.1g  | 43.1g   | Mild   | -      | -    
-13 | Philly Cheesesteak Sliders with Potato Wedges                                    | 900Kcal  | 83g    | 50g    | 45g     | Mild   | -      | -    
-14 | Hibachi Salmon with Roasted Potato, Snowpeas and Roasted Cauliflower             | 520Kcal  | 53g    | 14g    | 46g     | Mild   | 590mg  | 9g   
-15 | Creamy Mushroom Chicken with Egg Noodles & Grilled Asparagus                     | 860Kcal  | 85g    | 29g    | 68g     | Mild   | 190mg  | 6g   
-16 | Thai Chicken Red Curry                                                           | 585Kcal  | 60g    | 22.5g  | 49.5g   | Medium | -      | -    
-17 | Tandoori Fish with Rice and Mint Raita                                           | 674Kcal  | 73g    | 24g    | 30g     | N/A    | -      | -    
-18 | Greek Chicken Burger                                                             | 610Kcal  | 61g    | 10g    | 36g     | Mild   | -      | -    
-19 | Grilled Chicken with Alfredo Pasta                                               | 920Kcal  | 64g    | 51g    | 51g     | Mild   | -      | -    
-20 | Acai Bowl                                                                        | 387Kcal  | 60g    | 16.8g  | 5.8g    | N/A    | -      | -    
-21 | Egg & Cheese Croissant with Hash                                                 | 800Kcal  | 51.4g  | 56g    | 22.6g   | Mild   | -      | -    
-22 | Pulled Beef with Mashed Potato & Roasted Green Beans                             | 620Kcal  | 57g    | 16g    | 66g     | Mild   | 550mg  | 8g   
-23 | Tres Leches Pancakes                                                             | 440Kcal  | 70g    | 15g    | 5.7g    | N/A    | -      | -    
-24 | Overnight Oats Mixed Berry                                                       | 0Kcal    | 0g     | 0g     | 0g      | Medium | -      | -    
-25 | Breakfast Crunchwrap with Jalapeno Crema                                         | 670Kcal  | 52g    | 40g    | 21g     | Mild   | -      | -    
-26 | Chicken Cacciatore with Mushroom Risotto                                         | 635Kcal  | 78g    | 23.7g  | 34g     | Mild   | -      | -    
-27 | Chicken Chipotle Burrito Wrap                                                    | 520Kcal  | 59g    | 14g    | 41g     | N/A    | -      | -    
-28 | Gourmet Chicken Sandwich                                                         | 420Kcal  | 29g    | 22g    | 27g     | N/A    | -      | -    
-29 | Tandoori Chicken Wrap                                                            | 500Kcal  | 56g    | 22g    | 21g     | N/A    | -      | -    
-30 | Buffalo Chicken Wrap                                                             | 500Kcal  | 42g    | 22g    | 21g     | N/A    | -      | -    
-31 | Tandoori Chicken Sandwich                                                        | 330Kcal  | 27g    | 15g    | 23g     | N/A    | -      | -    
-32 | Honey Mustard Chicken Sandwich                                                   | 430Kcal  | 44g    | 14g    | 34g     | N/A    | -      | -    
-33 | Grilled Shrimp with Smoked Tomato Couscous and Zucchini                          | 480Kcal  | 56g    | 8g     | 48g     | Medium | 900mg  | 7g   
-34 | Chicken Fajita Bowl                                                              | 660Kcal  | 37g    | 31g    | 62g     | Mild   | 680mg  | 10g  
-35 | (Keto) Butter Chicken with Cauliflower Pilaf                                     | 510Kcal  | 18g    | 29g    | 45g     | Mild   | -      | -    
-36 | (Keto) Mongolian Beef with Broccoli and Sesame Garlic Zoodles                    | 556Kcal  | 37.8g  | 23.9g  | 37.5g   | Mild   | -      | -    
-37 | (Keto) Kabsa Chicken with Cauliflower Rice                                       | 491Kcal  | 16.8g  | 30.6g  | 34g     | Mild   | -      | -    
-38 | Palak Gosht with Roti and Rice                                                   | 0Kcal    | 0g     | 0g     | 0g      | Spicy  | -      | -    
-39 | Tarragon Chicken with Mashed Potatoes                                            | 648Kcal  | 48.4g  | 30.8g  | 46.9g   | Mild   | -      | -    
+1  | Korean-Style Black Bean Noodles                                                  | 0Kcal    | 0g     | 0g     | 0g      | Mild   | -      | -    
+2  | Chicken Shawarma Plate                                                           | 743Kcal  | 62g    | 33.08g | 49.48g  | Mild   | -      | -    
+3  | Butter Chicken                                                                   | 780Kcal  | 60g    | 34.48g | 56.57g  | Medium | -      | -    
+4  | Grilled Chicken Fajita Pasta                                                     | 628Kcal  | 56g    | 21.7g  | 48g     | Medium | -      | -    
+5  | Nando's Chicken with Peri Rice and Coleslaw                                      | 865Kcal  | 72g    | 46g    | 36g     | Medium | -      | -    
+6  | Beef Lasagna with Garlic Bread                                                   | 602Kcal  | 45g    | 32g    | 44g     | Mild   | -      | -    
+7  | Kung Pao Chicken with Jasmine Rice                                               | 595Kcal  | 71.5g  | 20g    | 34g     | Medium | -      | -    
+8  | Marry Me Chicken Orzo Bake with Broccoli                                         | 649Kcal  | 52g    | 23g    | 51g     | Mild   | -      | -    
+9  | Khao Soi                                                                         | 666Kcal  | 55g    | 39g    | 30g     | Medium | -      | -    
+10 | Nashville-Style Hot Chicken Sandwich                                             | 887Kcal  | 84g    | 40.5g  | 44g     | Spicy  | -      | -    
+11 | Beef Adana Kebab with Tomato Bulgur Pilaf                                        | 571Kcal  | 48.41g | 30g    | 27g     | Medium | -      | -    
+12 | Southern Chili with Cornbread                                                    | 463Kcal  | 53g    | 22.5g  | 17g     | Medium | -      | -    
+13 | Korean Braised Beef                                                              | 500Kcal  | 28g    | 40g    | 30g     | Mild   | -      | -    
+14 | Authentic Nihari with Naan                                                       | 800Kcal  | 70g    | 35g    | 45g     | Spicy  | -      | -    
+15 | Hyderabadi Biryani with Chicken 65                                               | 0Kcal    | 0g     | 0g     | 0g      | Medium | -      | -    
+16 | Bulgogi Chicken with Brown Rice                                                  | 550Kcal  | 50g    | 24g    | 30g     | Mild   | -      | -    
+17 | Honey Mustard Chicken Sandwich                                                   | 430Kcal  | 44g    | 14g    | 34g     | N/A    | -      | -    
+18 | Gourmet Chicken Sandwich                                                         | 420Kcal  | 29g    | 22g    | 27g     | N/A    | -      | -    
+19 | Tandoori Chicken Sandwich                                                        | 330Kcal  | 27g    | 15g    | 23g     | N/A    | -      | -    
+20 | Tandoori Chicken Wrap                                                            | 500Kcal  | 56g    | 22g    | 21g     | N/A    | -      | -    
+21 | Buffalo Chicken Wrap                                                             | 500Kcal  | 42g    | 22g    | 21g     | N/A    | -      | -    
+22 | Chicken Chipotle Burrito Wrap                                                    | 520Kcal  | 59g    | 14g    | 41g     | N/A    | -      | -    
+23 | (Keto) Khao Soi                                                                  | 443Kcal  | 16.1g  | 24.2g  | 39.8g   | Medium | -      | -    
+24 | (Keto) Grilled Chicken Fajita Pasta                                              | 450Kcal  | 19.6g  | 22.7g  | 41.9g   | Medium | -      | -    
+25 | (Keto) Butter Chicken with Cauliflower Pilaf                                     | 510Kcal  | 18g    | 29g    | 45g     | Mild   | -      | -    
+26 | (Keto) Beef Lasagna                                                              | 510Kcal  | 19g    | 20g    | 52g     | Mild   | -      | -    
+27 | Acai Bowl                                                                        | 387Kcal  | 60g    | 16.8g  | 5.8g    | N/A    | -      | -    
+28 | Moroccan Chicken with Couscous                                                   | 609Kcal  | 66.9g  | 19.2g  | 43g     | Mild   | -      | -    
+29 | Egg & Cheese Croissant with Hash                                                 | 800Kcal  | 51.4g  | 56g    | 22.6g   | Mild   | -      | -    
+30 | High Protein Breakfast Bowl                                                      | 714Kcal  | 64g    | 43g    | 34.3g   | Mild   | -      | -    
+31 | Tres Leches Pancakes                                                             | 440Kcal  | 70g    | 15g    | 5.7g    | N/A    | -      | -    
+32 | Overnight Oats Mixed Berry                                                       | 0Kcal    | 0g     | 0g     | 0g      | Medium | -      | -    
+33 | Caribbean Chicken with Garlic Green Beans                                        | 520Kcal  | 54g    | 19g    | 36g     | Medium | 490mg  | -    
+34 | Peri-Peri Chicken with Roasted Sweet Potato and Corn Salsa                       | 530Kcal  | 60g    | 10g    | 53g     | Mild   | 600mg  | 9g   
+35 | Cajun Chicken Bowl                                                               | 450Kcal  | 67g    | 8g     | 32g     | Mild   | 630mg  | 9g   
+36 | Sweet and Spicy Korean Beef Bulgogi with Sautéed Bok Choy and Garlic Soy Noodles | 340Kcal  | 13g    | 14g    | 35g     | Mild   | 670mg  | 5g   
+37 | Garlic Butter Steak Bites with Roasted Broccoli and Mixed Quinoa                 | 640Kcal  | 53g    | 22g    | 56g     | Mild   | 500mg  | -    
+38 | Lemon Pepper Shrimp with Fried Brown Rice & Asian Veggies                        | 660Kcal  | 65g    | 23g    | 51g     | Mild   | 1080mg | 10g  
+39 | Honey Glazed Salmon with Couscous, Grilled Asparagus and Mushroom                | 670Kcal  | 64g    | 27g    | 44g     | Medium | 730mg  | 6g   
