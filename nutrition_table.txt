@@ -1,6 +1,6 @@
 #  | Meal                                                                             | Calories | Carbs  | Fat    | Protein | Spice  | Sodium | Fiber
 ---+----------------------------------------------------------------------------------+----------+--------+--------+---------+--------+--------+------
-1  | Korean-Style Black Bean Noodles                                                  | 0Kcal    | 0g     | 0g     | 0g      | Mild   | -      | -    
+1  | Korean Black Bean Beef Noodles                                                   | 0Kcal    | 0g     | 0g     | 0g      | Mild   | -      | -    
 2  | Chicken Shawarma Plate                                                           | 743Kcal  | 62g    | 33.08g | 49.48g  | Mild   | -      | -    
 3  | Butter Chicken                                                                   | 780Kcal  | 60g    | 34.48g | 56.57g  | Medium | -      | -    
 4  | Grilled Chicken Fajita Pasta                                                     | 628Kcal  | 56g    | 21.7g  | 48g     | Medium | -      | -    

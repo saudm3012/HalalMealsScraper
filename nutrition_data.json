@@ -1,7 +1,7 @@
 [
   {
     "id": 409,
-    "title": "Korean-Style Black Bean Noodles",
+    "title": "Korean Black Bean Beef Noodles",
     "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795711509_6 (2).jpg",
     "total_price": "14.00",
     "kcal": "0Kcal",
@@ -42,10 +42,10 @@
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": null,
-    "side_title": null,
+    "short_title": "Korean-Style Black Bean Noodles",
+    "side_title": "with Seasoned Ground Beef",
     "sub_title": null,
-    "featured_text": null,
+    "featured_text": "Limited Time!",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
@@ -56,11 +56,32 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1647,
+        "id": 1660,
         "product_id": 409,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795711509_6 (2).jpg",
         "is_featured": true,
         "sort_order": 0
+      },
+      {
+        "id": 1661,
+        "product_id": 409,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721947_FLATLAY - PLATED - STYLED.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 1662,
+        "product_id": 409,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721956_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 1663,
+        "product_id": 409,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721959_FLATLAY - TRAY.png",
+        "is_featured": false,
+        "sort_order": 3
       }
     ],
     "_internal": {
