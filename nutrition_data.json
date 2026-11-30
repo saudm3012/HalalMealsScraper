@@ -42,8 +42,8 @@
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Korean-Style Black Bean Noodles",
-    "side_title": "with Seasoned Ground Beef",
+    "short_title": "Korean Black Bean Beef Noodles",
+    "side_title": "with Black Sesame Seeds",
     "sub_title": null,
     "featured_text": "Limited Time!",
     "show_heating_details": true,
@@ -56,28 +56,28 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1660,
+        "id": 1664,
         "product_id": 409,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795711509_6 (2).jpg",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 1661,
+        "id": 1665,
         "product_id": 409,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721947_FLATLAY - PLATED - STYLED.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 1662,
+        "id": 1666,
         "product_id": 409,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721956_CLOSEUP 3 - VARIED.png",
         "is_featured": false,
         "sort_order": 2
       },
       {
-        "id": 1663,
+        "id": 1667,
         "product_id": 409,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721959_FLATLAY - TRAY.png",
         "is_featured": false,
