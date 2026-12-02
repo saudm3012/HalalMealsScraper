@@ -1,51 +1,51 @@
 [
   {
-    "id": 409,
-    "title": "Korean Black Bean Beef Noodles",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795711509_6 (2).jpg",
-    "total_price": "14.00",
-    "kcal": "0Kcal",
-    "carbs": "0g",
+    "id": 102,
+    "title": "Beef Kafta with Pilaf",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776409986_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "700Kcal",
+    "carbs": "60g",
     "nutrition_per_serving": {
-      "calories": "0Kcal",
-      "carbs": "0g",
-      "fat": "0g",
-      "protein": "0g",
+      "calories": "700Kcal",
+      "carbs": "60g",
+      "fat": "20g",
+      "protein": "70g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Wheat Noodles, Onion, Garlic, Zucchini, Sugar, Soy Sauce, Rice Vinegar, Veg Oyster Sauce, Cornstarch, Ground Beef, Black Sesame, Green Onion, Vegetable Oil, Chicken Stock",
+    "ingredients": "Ground Beef, Salt, Paprika, 7 Spice (Cumin, Cardamom Powder, Paprika, Coriander, Cloves, Cinnamon), White Pepper, Chicken Bouillon, Baking Powder, Cayenne ,Parsley, Cilantro, Mint, Lemon, Garlic,  Olive Oil, Sumac, Yogurt, Carrots, White Cabbage, Bulgur",
     "is_active": true,
-    "description": "<p>Savory black bean noodles tossed with seasoned ground beef, zucchini, and onions, finished with black sesame seeds and green onion.</p>",
-    "product_id": null,
-    "allergens": null,
+    "description": "Succulent ground beef kafta kebabs served with fragrant rice pilaf, garlic yogurt sauce and fresh coleslaw.",
+    "product_id": "HMP00102",
+    "allergens": "Milk, Wheat",
     "product_category": "MAIN",
-    "price_after_discount": "14.00",
+    "price_after_discount": "16.03",
     "category": "Mains",
     "spice_level": "Mild",
-    "protien": "0g",
-    "fats": "0g",
-    "total_price_weekly": "14.00",
-    "price_after_discount_weekly": "14.00",
+    "protien": "70g",
+    "fats": "20g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
     "tags": [
       {
-        "label": "Black Friday Special",
-        "textColor": "#020202",
-        "bgColor": "#FFD700"
+        "label": "TRENDING",
+        "textColor": "#000000",
+        "bgColor": "#ecd03b"
       }
     ],
     "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "HMML0216",
+    "cuisine": "MIDDLE EASTERN",
+    "sku": "HMML0029",
     "protein_source": "Beef",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Korean Black Bean Beef Noodles",
-    "side_title": "with Black Sesame Seeds",
-    "sub_title": null,
-    "featured_text": "Limited Time!",
+    "short_title": "Beef Kafta",
+    "side_title": "with Pilaf",
+    "sub_title": "Char grilled flavor with a keto edge",
+    "featured_text": "70g protein",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
@@ -56,30 +56,30 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1664,
-        "product_id": 409,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795711509_6 (2).jpg",
+        "id": 1608,
+        "product_id": 102,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776409986_FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 1665,
-        "product_id": 409,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721947_FLATLAY - PLATED - STYLED.png",
+        "id": 1609,
+        "product_id": 102,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776409991_CLOSEUP 1 - PROTEIN.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 1666,
-        "product_id": 409,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721956_CLOSEUP 3 - VARIED.png",
+        "id": 1610,
+        "product_id": 102,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776409993_CLOSEUP 2 - SIDES.png",
         "is_featured": false,
         "sort_order": 2
       },
       {
-        "id": 1667,
-        "product_id": 409,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1795721959_FLATLAY - TRAY.png",
+        "id": 1611,
+        "product_id": 102,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776409996_CLOSEUP 3 - VARIED.png",
         "is_featured": false,
         "sort_order": 3
       }
@@ -89,46 +89,46 @@
     }
   },
   {
-    "id": 73,
-    "title": "Chicken Shawarma Plate",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559361_FLATLAY - PLATED - STYLED.png",
+    "id": 305,
+    "title": "Salmon and Shrimp Hibachi Fried Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415087_FLATLAY - PLATED - STYLED.png",
     "total_price": "16.03",
-    "kcal": "743Kcal",
-    "carbs": "62g",
+    "kcal": "372Kcal",
+    "carbs": "22g",
     "nutrition_per_serving": {
-      "calories": "743Kcal",
-      "carbs": "62g",
-      "fat": "33.08g",
-      "protein": "49.48g",
+      "calories": "372Kcal",
+      "carbs": "22g",
+      "fat": "16g",
+      "protein": "30.5g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Boneless Chicken Thighs, Basmati Rice, Vegetable Oil, Assorted Seasonings (Paprika, Salt, Black Pepper, Cumin, 5 Spices (Star Anise, Cloves, Cinnamon, Fennel Seeds, Sichuan Peppercorns) Honey, Orange Juice, Cardamom) Onions, Garlic, Ginger, Chicken Bouillon, Coriander, Black Pepper, Green Lentils, Parsley, Tomatoes, Olive Oil",
+    "ingredients": "Salmon, shrimp, Lemon Pepper, Black Pepper, Garlic Powder, Smoked Paprika Powder, Old Bay Seasoning, Red Pepper Flakes, Salt, Brown Rice, Egg, Carrot, Red Bell Pepper, Onion, Soy Sauce, Broccoli, Sesame Seeds, Green Onion, Apple Cider Vinegar, Ginger, Sugar",
     "is_active": true,
-    "description": "Tender, spiced chicken thigh grilled to perfection and served with hearty mujadara\u2014fragrant green lentil rice topped with crispy fried onions. Paired with fresh tabbouleh and a bold garlic toum sauce, this plate brings classic Middle Eastern comfort and flavor to every bite.",
-    "product_id": "HMP00070",
-    "allergens": "Sulphites",
+    "description": "A sizzling fusion of garlic-seasoned salmon cubes and juicy shrimp, seared to perfection. Served with hearty brown rice stir-fried with vibrant veggies, egg, and a splash of soy sauce, then drizzled with savory hibachi sauce. Garnished with toasted sesame seeds and fresh green onions for a flavorful, protein-packed twist on a classic hibachi bowl.",
+    "product_id": null,
+    "allergens": "Fish, Crustaceans and mollusks, Soy, Sesame, Egg, Wheat Gluten",
     "product_category": "MAIN",
     "price_after_discount": "16.03",
     "category": "Mains",
-    "spice_level": "Mild",
-    "protien": "49.48g",
-    "fats": "33.08g",
+    "spice_level": "Medium",
+    "protien": "30.5g",
+    "fats": "16g",
     "total_price_weekly": "13.75",
     "price_after_discount_weekly": "13.75",
     "tags": [],
     "is_featured": false,
-    "cuisine": "MIDDLE EASTERN",
-    "sku": "HMML0119",
-    "protein_source": "Chicken",
+    "cuisine": "ASIAN",
+    "sku": "IMML0012",
+    "protein_source": "Seafood",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Chicken Shawarma Plate",
-    "side_title": "with Mujadara & Tabbouleh",
-    "sub_title": "A street food favorite turned full comfort plate",
-    "featured_text": "49g protein",
+    "short_title": "Salmon and Shrimp Hibachi Fried Rice",
+    "side_title": "with Hibachi Sauce",
+    "sub_title": "Sizzling takeout style flavor at home",
+    "featured_text": "31g protein",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
@@ -139,30 +139,30 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1117,
-        "product_id": 73,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559361_FLATLAY - PLATED - STYLED.png",
+        "id": 860,
+        "product_id": 305,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415087_FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 1118,
-        "product_id": 73,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559363_CLOSEUP 1 - PROTEIN.png",
+        "id": 861,
+        "product_id": 305,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415091_CLOSEUP 1 - PROTEIN.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 1119,
-        "product_id": 73,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559366_CLOSEUP 2 - SIDES.png",
+        "id": 862,
+        "product_id": 305,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415093_CLOSEUP 2 - SIDES.png",
         "is_featured": false,
         "sort_order": 2
       },
       {
-        "id": 1120,
-        "product_id": 73,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559367_CLOSEUP 3 - VARIED.png",
+        "id": 863,
+        "product_id": 305,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415095_CLOSEUP 3 - VARIED.png",
         "is_featured": false,
         "sort_order": 3
       }
@@ -172,75 +172,89 @@
     }
   },
   {
-    "id": 65,
-    "title": "Butter Chicken",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776111182_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "780Kcal",
-    "carbs": "60g",
+    "id": 379,
+    "title": "Spiced Thyme Chicken with Sweet Potato Mash & Sauteed Kale",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775766048_2FLATLAY - PLATED - STYLED.png",
+    "total_price": "18.00",
+    "kcal": "700Kcal",
+    "carbs": "63g",
     "nutrition_per_serving": {
-      "calories": "780Kcal",
-      "carbs": "60g",
-      "fat": "34.48g",
-      "protein": "56.57g",
-      "sodium": null,
-      "fiber": null,
+      "calories": "700Kcal",
+      "carbs": "63g",
+      "fat": "33g",
+      "protein": "40g",
+      "sodium": "710mg",
+      "fiber": "10g",
       "saturated_fat": null
     },
-    "ingredients": "Chicken Breast, Onion, Vegetable Oil, Bay Leaves, Cloves, Black Cardamom, Green Cardamom, Mace, Cinnamon, Cumin, Fennel, Garlic, Ginger, Green Chili, Fenugreek, Melon Seeds, Tomatoes, Coriander, Cashews, Black Pepper, Red Chili Powder, Heavy Cream, Basmati Rice, Naan (Wheat)",
+    "ingredients": "Sweet Potato, Whole Milk, Maple Syrup, Butter, Salt, Black Pepper, Thyme, Boneless Chicken Thigh, Balsamic Vinegar, Honey, Olive Oil, Paprika, Chili Powder, Cumin, Kale, Carrots, Garlic, Avocado Oil, Olive Oil, Balsamic Vinegar, Lemon",
     "is_active": true,
-    "description": "Aromatic succulent chicken pieces cooked in n an incredible creamy curry sauce served with rice and naan",
-    "product_id": "HMP00062",
-    "allergens": "Milk, Tree Nuts",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Medium",
-    "protien": "56.57g",
-    "fats": "34.48g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
+    "description": "<p>Juicy spiced chicken thigh, infused with thyme and warm aromatics, served over creamy sweet potato mash and paired with balsamic-kissed saut\u00e9ed kale and carrots, finished with fresh parsley.</p>",
+    "product_id": null,
+    "allergens": null,
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "40g",
+    "fats": "33g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
     "tags": [],
     "is_featured": false,
-    "cuisine": "INDO-PAK",
-    "sku": "HMML0077",
+    "cuisine": "WESTERN",
+    "sku": "IMML0026",
     "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
+    "sodium": "710mg",
+    "fiber": "10g",
     "saturated_fat": null,
-    "short_title": "Butter Chicken",
-    "side_title": "with Naan & Rice",
-    "sub_title": "Bold heat balanced with big flavor",
-    "featured_text": "56g protein",
+    "short_title": "Spiced Thyme Chicken",
+    "side_title": "with Sweet Potato Mash & Sauteed Kale",
+    "sub_title": "Balanced meal with big flavor",
+    "featured_text": "40g protein",
     "show_heating_details": true,
-    "collection_tags": [],
+    "collection_tags": [
+      "protein-plus"
+    ],
     "meal_type": [
       "LUNCH-DINNER"
     ],
     "is_eligible_for_free_meals": false,
     "sort_order": 2,
-    "formatted_collection_tags": [],
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
     "images": [
       {
-        "id": 758,
-        "product_id": 65,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776111182_FLATLAY - PLATED - STYLED.png",
+        "id": 947,
+        "product_id": 379,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775766048_2FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 759,
-        "product_id": 65,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776111361_CLOSEUP 2 - SIDES.png",
+        "id": 948,
+        "product_id": 379,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775766052_CLOSEUP 1 - PROTEIN.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 760,
-        "product_id": 65,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776111366_2CLOSEUP 3 - VARIED.png",
+        "id": 949,
+        "product_id": 379,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775766057_CLOSEUP 2 - SIDES.png",
         "is_featured": false,
         "sort_order": 2
+      },
+      {
+        "id": 950,
+        "product_id": 379,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775766059_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
       }
     ],
     "_internal": {
@@ -248,46 +262,46 @@
     }
   },
   {
-    "id": 9,
-    "title": "Grilled Chicken Fajita Pasta",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776914366_FLATLAY - PLATED - STYLED.png",
+    "id": 104,
+    "title": "Nashville-Style Hot Chicken Sandwich",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139199_FLATLAY - PLATED - STYLED.png",
     "total_price": "16.03",
-    "kcal": "628Kcal",
-    "carbs": "56g",
+    "kcal": "887Kcal",
+    "carbs": "84g",
     "nutrition_per_serving": {
-      "calories": "628Kcal",
-      "carbs": "56g",
-      "fat": "21.7g",
-      "protein": "48g",
+      "calories": "887Kcal",
+      "carbs": "84g",
+      "fat": "40.5g",
+      "protein": "44g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Chicken Breast, Penne pasta, Vegetable Oil, Onions, Garlic, Assorted Bell Peppers, Butter, Milk, Heavy Cream, Cream Cheese, Fajita Seasoning, Mozzarella Cheese, Assorted Sauteed Veggies (Carrots, Green Beans, Broccoli), Flour",
+    "ingredients": "Chicken Breast, Wheat Burger Buns, Flour, Eggs, Buttermilk, Nashville-Style Dry Rub Seasoning, Mayo, Pickles, Vegetable Oil, Potatoes, Cabbage, Carrots, Mustard",
     "is_active": true,
-    "description": "Succulent grilled chicken breast served with a creamy fajita pasta, served with seasonal sauteed veggies.",
-    "product_id": "HMP00006",
-    "allergens": "Milk, Wheat",
+    "description": "Spicy Nashville-style fried chicken burger served with our chef's special sauce, pickles, creamy coleslaw and potato wedges.",
+    "product_id": "HMP00104",
+    "allergens": "Milk, Wheat, Eggs, Mustard",
     "product_category": "MAIN",
     "price_after_discount": "16.03",
     "category": "Mains",
-    "spice_level": "Medium",
-    "protien": "48g",
-    "fats": "21.7g",
+    "spice_level": "Spicy",
+    "protien": "44g",
+    "fats": "40.5g",
     "total_price_weekly": "13.75",
     "price_after_discount_weekly": "13.75",
     "tags": [],
     "is_featured": false,
-    "cuisine": "ITALIAN",
-    "sku": "HMML0133",
+    "cuisine": "WESTERN",
+    "sku": "HMML0062",
     "protein_source": "Chicken",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Grilled Chicken Fajita Pasta",
-    "side_title": "with Saut\u00e9ed Veggies",
-    "sub_title": null,
-    "featured_text": "42g protein",
+    "short_title": "Nashville-Style Hot Chicken Sandwich",
+    "side_title": "with Potato Wedges",
+    "sub_title": "Bold heat balanced with big flavor",
+    "featured_text": "44g protein",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
@@ -298,30 +312,30 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1220,
-        "product_id": 9,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776914366_FLATLAY - PLATED - STYLED.png",
+        "id": 931,
+        "product_id": 104,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139199_FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 1221,
-        "product_id": 9,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776914368_CLOSEUP 1 - PROTEIN.png",
+        "id": 932,
+        "product_id": 104,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139204_CLOSEUP 1 - PROTEIN.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 1222,
-        "product_id": 9,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776914371_CLOSEUP 2 - SIDES.png",
+        "id": 933,
+        "product_id": 104,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139209_CLOSEUP 2 - SIDES.png",
         "is_featured": false,
         "sort_order": 2
       },
       {
-        "id": 1223,
-        "product_id": 9,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776914373_CLOSEUP 3 - VARIED.png",
+        "id": 934,
+        "product_id": 104,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139212_CLOSEUP 3 - VARIED.png",
         "is_featured": false,
         "sort_order": 3
       }
@@ -331,61 +345,89 @@
     }
   },
   {
-    "id": 171,
-    "title": "Nando's Chicken with Peri Rice and Coleslaw",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1782864617_PLC_Nandos_Chicken.png",
-    "total_price": "16.03",
-    "kcal": "865Kcal",
-    "carbs": "72g",
+    "id": 333,
+    "title": "Red Curry Chicken with Shiritake Noodles & Sauteed Broccolini",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775765793_FLATLAY - PLATED - STYLED.png",
+    "total_price": "18.00",
+    "kcal": "670Kcal",
+    "carbs": "32g",
     "nutrition_per_serving": {
-      "calories": "865Kcal",
-      "carbs": "72g",
-      "fat": "46g",
-      "protein": "36g",
-      "sodium": null,
-      "fiber": null,
+      "calories": "670Kcal",
+      "carbs": "32g",
+      "fat": "30g",
+      "protein": "63g",
+      "sodium": "810mg",
+      "fiber": "11g",
       "saturated_fat": null
     },
-    "ingredients": "Bone- in Chicken Quarter Leg, Chili Powder, Cumin, Garlic Powder, Smoked Paprika, Peri Peri Sauce, Olive Oil, Butter, Tomato Paste, Red Bell Pepper, Onion, Garlic, Basmati Rice, Chicken Stock, Turmeric, Oregano, Red Chili Flakes, Green Peas, Cilantro, Mayo, Cabbage, Carrot, Apple Cider Vinegar, Salt, Black Pepper, Heavy Cream",
+    "ingredients": "Boneless Chicken Breast, Coconut Milk, Vegetable Broth, Red Curry Paste, Vegetable Oil, Basil, Sugars, Fish Sauce, Broccolini, Shirataki Noodles, Lime, Ginger",
     "is_active": true,
-    "description": "Treat yourself to our zesty Peri Chicken, marinated in bold spices for a perfect burst of flavor. Paired with fragrant spiced rice and a refreshing coleslaw, this meal offers a delicious mix of tangy, savory, and crunchy textures.",
-    "product_id": "HMP00171",
-    "allergens": "Egg, Milk",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Medium",
-    "protien": "36g",
-    "fats": "46g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
+    "description": "<p>Tender chicken in a fragrant red curry, paired with saut\u00e9ed broccolini and light shirataki noodles. A rich, aromatic bowl with vibrant flavors and a clean, balanced finish.</p>",
+    "product_id": null,
+    "allergens": "Fish, Soy",
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "63g",
+    "fats": "30g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
     "tags": [],
     "is_featured": false,
-    "cuisine": "CONTINENTAL",
-    "sku": "HMML0167",
+    "cuisine": "WESTERN",
+    "sku": "IMML0041",
     "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
+    "sodium": "810mg",
+    "fiber": "11g",
     "saturated_fat": null,
-    "short_title": "Nando's Chicken",
-    "side_title": "with Peri Rice and Coleslaw",
-    "sub_title": "Bright peri flavors with a smoky finish",
-    "featured_text": "36g protein",
+    "short_title": "Red Curry Chicken",
+    "side_title": "with Shiritake Noodles & Sauteed Broccolini",
+    "sub_title": "Bright zesty flavor that wakes up every bite",
+    "featured_text": "63g protein",
     "show_heating_details": true,
-    "collection_tags": [],
+    "collection_tags": [
+      "protein-plus"
+    ],
     "meal_type": [
       "LUNCH-DINNER"
     ],
     "is_eligible_for_free_meals": false,
     "sort_order": 4,
-    "formatted_collection_tags": [],
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
     "images": [
       {
-        "id": 1542,
-        "product_id": 171,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1782864617_PLC_Nandos_Chicken.png",
+        "id": 943,
+        "product_id": 333,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775765793_FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
+      },
+      {
+        "id": 944,
+        "product_id": 333,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775765796_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 945,
+        "product_id": 333,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775765798_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 946,
+        "product_id": 333,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775765801_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
       }
     ],
     "_internal": {
@@ -393,46 +435,46 @@
     }
   },
   {
-    "id": 8,
-    "title": "Beef Lasagna with Garlic Bread",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889408_FLATLAY - PLATED - STYLED.png",
+    "id": 103,
+    "title": "Shish Taouk with Turkish Ezme",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776916175_FLATLAY - PLATED - STYLED.png",
     "total_price": "16.03",
-    "kcal": "602Kcal",
-    "carbs": "45g",
+    "kcal": "585Kcal",
+    "carbs": "65g",
     "nutrition_per_serving": {
-      "calories": "602Kcal",
-      "carbs": "45g",
-      "fat": "32g",
-      "protein": "44g",
+      "calories": "585Kcal",
+      "carbs": "65g",
+      "fat": "16g",
+      "protein": "42g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Ground Beef, Lasagna Sheets, Onions, Crushed Tomatoes, Tomato Paste, Italian Seasoning, Garlic, Olive Oil, Parsley, Basil, Mozzarella Cheese, Ricotta, Parmesan, Eggs, Garlic Bread (Butter, Parsley, Garlic)",
+    "ingredients": "Chicken Breast, Vegetable Oil, Assorted Spices, Garlic, Sweet Pepper Paste, Pomegranate Molasses, Tomatoes, Green Chili, Pul Biber, Olive Oil, Sumac, Green Bell Peppers",
     "is_active": true,
-    "description": "Ground beef lasagna assembled with layers of ground beef and ricotta served with garlic bread and green beans",
-    "product_id": "HMP00005",
-    "allergens": "Eggs, Wheat, Milk",
+    "description": "Succulent chicken skewers marinated with traditional middle eastern spices served with pilaf rice and homestyle turkish sauce made with tomatoes, chili, pomegranate molasses and sweet red pepper paste. This meal is served with sauteed bell peppers and turkish peppers, garnished with parsley and sumac.",
+    "product_id": "HMP00103",
+    "allergens": "NIL",
     "product_category": "MAIN",
     "price_after_discount": "16.03",
     "category": "Mains",
-    "spice_level": "Mild",
-    "protien": "44g",
-    "fats": "32g",
+    "spice_level": "Medium",
+    "protien": "42g",
+    "fats": "16g",
     "total_price_weekly": "13.75",
     "price_after_discount_weekly": "13.75",
     "tags": [],
     "is_featured": false,
-    "cuisine": "ITALIAN",
-    "sku": "HMML0055",
-    "protein_source": "Beef",
+    "cuisine": "MEDITERRANEAN",
+    "sku": "HMML0066",
+    "protein_source": "Chicken",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Beef Lasagna",
-    "side_title": "with Garlic Bread",
-    "sub_title": "Italian comfort with cheesy savory depth",
-    "featured_text": "44g protein",
+    "short_title": "Shish Taouk",
+    "side_title": "with Turkish Ezme",
+    "sub_title": "Bold heat balanced with big flavor",
+    "featured_text": "60g protein",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
@@ -443,30 +485,678 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1195,
-        "product_id": 8,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889408_FLATLAY - PLATED - STYLED.png",
+        "id": 1638,
+        "product_id": 103,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776916175_FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 1196,
-        "product_id": 8,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889420_CLOSEUP 1 - PROTEIN.png",
+        "id": 1639,
+        "product_id": 103,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776916182_CLOSEUP 1 - PROTEIN.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 1197,
-        "product_id": 8,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889423_CLOSEUP 2 - SIDES.png",
+        "id": 1640,
+        "product_id": 103,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776916184_CLOSEUP 2 - SIDES.png",
         "is_featured": false,
         "sort_order": 2
       },
       {
-        "id": 1198,
-        "product_id": 8,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889425_CLOSEUP 3 - VARIED.png",
+        "id": 1641,
+        "product_id": 103,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776916187_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 378,
+    "title": "Cajun Chicken Bowl",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763510_2FLATLAY - PLATED - STYLED.png",
+    "total_price": "18.00",
+    "kcal": "450Kcal",
+    "carbs": "67g",
+    "nutrition_per_serving": {
+      "calories": "450Kcal",
+      "carbs": "67g",
+      "fat": "8g",
+      "protein": "32g",
+      "sodium": "630mg",
+      "fiber": "9g",
+      "saturated_fat": null
+    },
+    "ingredients": "Potatoes, Olive Oil, Salt, Boneless Chicken Breast, Butter, Honey, Cajun Seasoning, Cilantro, Red Pepper, Yellow Pepper, White Onion, Tomatoes, Parsley, Roasted Peppers, Water, Sriracha",
+    "is_active": true,
+    "description": "<p>Juicy Cajun-seasoned chicken with vibrant roasted peppers, served with hearty potatoes and a tangy tomato chutney. A bold, flavorful bowl with layered spice and savory depth.</p>",
+    "product_id": null,
+    "allergens": "Milk",
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "32g",
+    "fats": "8g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "MEXICAN",
+    "sku": "IMML0033",
+    "protein_source": "Chicken",
+    "sodium": "630mg",
+    "fiber": "9g",
+    "saturated_fat": null,
+    "short_title": "Cajun Chicken Bowl",
+    "side_title": "with Potatoes & Tomato Chutney",
+    "sub_title": "Vibrant and balanced dish for any-day",
+    "featured_text": "32g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "protein-plus"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 6,
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
+    "images": [
+      {
+        "id": 761,
+        "product_id": 378,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763510_2FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 762,
+        "product_id": 378,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763513_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 763,
+        "product_id": 378,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763516_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 764,
+        "product_id": 378,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763551_2CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 302,
+    "title": "Jerk Chicken Pasta",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776210408_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "800Kcal",
+    "carbs": "78g",
+    "nutrition_per_serving": {
+      "calories": "800Kcal",
+      "carbs": "78g",
+      "fat": "34.5g",
+      "protein": "46g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Chicken Breast, Jerk Seasoning, Vegetable Oil, Coconut Milk, Brown Sugar, Soy Sauce, Bonnet Peppers, Heavy Cream, Bell Peppers, Onion, Salt, Black Pepper, Thyme, Mozzerella Cheese, Flour, Carrot, Broccoli, Green Beans, Pasta, Green Onion",
+    "is_active": true,
+    "description": "Bold jerk-seasoned chicken breast served over penne pasta tossed in a creamy jerk sauce. Paired with broccoli, carrots, and green beans, and finished with fresh green onions\u2014this dish blends Caribbean heat with comforting pasta flair.",
+    "product_id": null,
+    "allergens": "Milk, Wheat, Soy, Wheat Gluten",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Mild",
+    "protien": "46g",
+    "fats": "34.5g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ITALIAN",
+    "sku": "IMML0010",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Jerk Chicken Pasta",
+    "side_title": "with Broccoli & Green Beans",
+    "sub_title": "Caribbean heat wrapped in creamy pasta comfort",
+    "featured_text": "46g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 7,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 888,
+        "product_id": 302,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776210408_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 889,
+        "product_id": 302,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776210412_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 890,
+        "product_id": 302,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776210416_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 891,
+        "product_id": 302,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776210418_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 100,
+    "title": "Peri Peri Chicken with Portuguese Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Peri%20Peri%20Chicken%20with%20Portugese%20Rice.png",
+    "total_price": "16.03",
+    "kcal": "734Kcal",
+    "carbs": "40g",
+    "nutrition_per_serving": {
+      "calories": "734Kcal",
+      "carbs": "40g",
+      "fat": "33g",
+      "protein": "67g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Bone-in Chicken Leg, Peri-Peri Spices, Bell Peppers, Vegetable Oil, Basmati Rice, Coriander, Garlic, Onion, Vinegar, Lemon Juice, Pinto Beans, Tomatoes, Green Beans",
+    "is_active": true,
+    "description": "Grilled chicken marinated with smoky peri-peri spice served with Portuguese rice, sauteed green beans and peri-peri sauce.",
+    "product_id": "HMP00100",
+    "allergens": "Sulphites",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Medium",
+    "protien": "67g",
+    "fats": "33g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [
+      {
+        "label": "BESTSELLER",
+        "textColor": "#000000",
+        "bgColor": "#ecd03b"
+      }
+    ],
+    "is_featured": false,
+    "cuisine": "CONTINENTAL",
+    "sku": "HMML0024",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Peri Peri Chicken",
+    "side_title": "with Portuguese Rice",
+    "sub_title": "Smoky savory goodness done right",
+    "featured_text": "67g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 8,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 1616,
+        "product_id": 100,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Peri%20Peri%20Chicken%20with%20Portugese%20Rice.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 105,
+    "title": "Creamy Cajun Chicken Pasta",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413217_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "956Kcal",
+    "carbs": "92g",
+    "nutrition_per_serving": {
+      "calories": "956Kcal",
+      "carbs": "92g",
+      "fat": "32g",
+      "protein": "75g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Chicken Breast, Cajun Seasoning, Heavy Cream, Cream Cheese, Garlic, Olive Oil, Bell Peppers, Onions, Sauteed Veggies (Carrots, Green Beans, Broccoli), Wheat Pasta",
+    "is_active": true,
+    "description": "Grilled chicken breast seasoned with Cajun spices, served on a bed of pasta and a mouth-watering creamy sauce and a side of sauteed vegetables.",
+    "product_id": "HMP00105",
+    "allergens": "Milk, Wheat",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "N/A",
+    "protien": "75g",
+    "fats": "32g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ITALIAN",
+    "sku": "HMML0023",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Creamy Cajun Chicken Pasta",
+    "side_title": "with Sauteed Vegetables",
+    "sub_title": "Deep, savory richness with bold Cajun character",
+    "featured_text": "75g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 9,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 848,
+        "product_id": 105,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413217_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 849,
+        "product_id": 105,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413220_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 850,
+        "product_id": 105,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413223_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 851,
+        "product_id": 105,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413225_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 114,
+    "title": "(Keto) Colombian Steak with Tomatoes & Onions",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776565670_FLATLAY - PLATED - STYLED.png",
+    "total_price": "18.33",
+    "kcal": "469Kcal",
+    "carbs": "13.2g",
+    "nutrition_per_serving": {
+      "calories": "469Kcal",
+      "carbs": "13.2g",
+      "fat": "30g",
+      "protein": "40g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Steak, Olive Oil, Onions, Tomatoes, Garlic, Broccoli, Eggs, Salt, Black Pepper, Cumin",
+    "is_active": true,
+    "description": "Succulent pieces of steak cooked in a tangy tomato and onion gravy served with broccoli fried rice and fried egg, garnished with fresh parsley.",
+    "product_id": "HMP00114",
+    "allergens": "Egg",
+    "product_category": "KETO",
+    "price_after_discount": "18.33",
+    "category": "Keto",
+    "spice_level": "Mild",
+    "protien": "40g",
+    "fats": "30g",
+    "total_price_weekly": "15.75",
+    "price_after_discount_weekly": "15.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "Drinks",
+    "sku": "HMKT0060",
+    "protein_source": "Beef",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Colombian Steak",
+    "side_title": "with Tomatoes & Onions",
+    "sub_title": "Balanced comfort with plenty to love",
+    "featured_text": "40g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "keto"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 10,
+    "formatted_collection_tags": [
+      {
+        "name": "keto",
+        "title": "Keto"
+      }
+    ],
+    "images": [
+      {
+        "id": 1158,
+        "product_id": 114,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776565670_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 1159,
+        "product_id": 114,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776565675_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 1160,
+        "product_id": 114,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776565677_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 1161,
+        "product_id": 114,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776565679_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 95,
+    "title": "Karachi Beef Biryani",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Karachi%20Beef%20Biryani.png",
+    "total_price": "16.03",
+    "kcal": "860Kcal",
+    "carbs": "72g",
+    "nutrition_per_serving": {
+      "calories": "860Kcal",
+      "carbs": "72g",
+      "fat": "40g",
+      "protein": "52g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Beef, Basmati rice, Potatoes, Yogurt, Onions, Parsley, Cilantro, Tomatoes, Vegetable Oil, Ginger, Garlic, Mint, Spices (Cumin, Turmeric, Cinnamon, Cardamom, Chili Powder, Garam Masala)",
+    "is_active": true,
+    "description": "Tender prices of boneless beef and potatoes cooked in fragrant rice and aromatic Karachi spices served with mint raita.",
+    "product_id": "HMP00095",
+    "allergens": "Milk",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Medium",
+    "protien": "52g",
+    "fats": "40g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "INDO-PAK",
+    "sku": "HMML0124",
+    "protein_source": "Beef",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Karachi Beef Biryani",
+    "side_title": "with Mint Raita",
+    "sub_title": "Bold heat balanced with big flavor",
+    "featured_text": "52g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 11,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 196,
+        "product_id": 95,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Karachi%20Beef%20Biryani.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 289,
+    "title": "Chicken Alfredo Lasagna",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559214_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "790Kcal",
+    "carbs": "78g",
+    "nutrition_per_serving": {
+      "calories": "790Kcal",
+      "carbs": "78g",
+      "fat": "35g",
+      "protein": "47g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Chicken Breast, Vegetable Oil, Butter, Flour, Garlic, Salt, Black Pepper, Italian Seasoning, Onion, Chili Flakes, Milk, Heavy Cream, Mozzerella Cheese, Parmesan Cheese, Lasagna Sheets, Broccoli, Carrots, Green Beans",
+    "is_active": true,
+    "description": "Layers of tender chicken, creamy Alfredo sauce, and melted mozzarella and Parmesan cheese come together in this rich and comforting lasagna. Served with a side of sauteed broccoli, carrots, and green beans for a touch of freshness, along with a warm, buttery garlic bread slice for the perfect finishing touch. A hearty, indulgent meal packed with classic Italian flavors.",
+    "product_id": null,
+    "allergens": "Milk, Wheat",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Mild",
+    "protien": "47g",
+    "fats": "35g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ITALIAN",
+    "sku": "HMML0204",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Chicken Alfredo Lasagna",
+    "side_title": "with Garlic Bread",
+    "sub_title": "Italian comfort with cheesy savory depth",
+    "featured_text": "47g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 12,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 1109,
+        "product_id": 289,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559214_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 1110,
+        "product_id": 289,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559218_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 1111,
+        "product_id": 289,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559220_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 1112,
+        "product_id": 289,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776559223_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 304,
+    "title": "Thai Basil Chicken with Bok Choy",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415020_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "647Kcal",
+    "carbs": "54g",
+    "nutrition_per_serving": {
+      "calories": "647Kcal",
+      "carbs": "54g",
+      "fat": "30g",
+      "protein": "40g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Ground Chicken, Soy Sauce, Sesame Oil, Garlic, Ginger, Olive Oil, Cashew, Basil, Palm Sugar, Egg, Jasmine Rice, Bok Choy",
+    "is_active": true,
+    "description": "A bold and aromatic Thai-inspired dish with juicy basil ground chicken stir-fried with garlic, chilies, and herbs. Served over jasmine rice with sesame-soy bok choy and topped with a fried egg, fresh basil, and sesame seeds \u2014 a spicy-sweet comfort bowl with a wholesome twist.",
+    "product_id": null,
+    "allergens": "Egg, Soy, Sesame, Tree Nuts, Wheat Gluten",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Mild",
+    "protien": "40g",
+    "fats": "30g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [
+      {
+        "label": "ONE OF A KIND",
+        "textColor": "#ffffffff",
+        "bgColor": "#285c4d"
+      }
+    ],
+    "is_featured": false,
+    "cuisine": "ASIAN",
+    "sku": "IMML0013",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Thai Basil Chicken",
+    "side_title": "with Bok Choy",
+    "sub_title": "Bold heat balanced with big flavor",
+    "featured_text": "40g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 13,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 1612,
+        "product_id": 304,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415020_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 1613,
+        "product_id": 304,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415023_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 1614,
+        "product_id": 304,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415026_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 1615,
+        "product_id": 304,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415028_CLOSEUP 3 - VARIED.png",
         "is_featured": false,
         "sort_order": 3
       }
@@ -522,7 +1212,7 @@
       "LUNCH-DINNER"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 6,
+    "sort_order": 14,
     "formatted_collection_tags": [],
     "images": [
       {
@@ -538,640 +1228,46 @@
     }
   },
   {
-    "id": 295,
-    "title": "Marry Me Chicken Orzo Bake with Broccoli",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418520_FLATLAY - PLATED - STYLED.png",
+    "id": 96,
+    "title": "Chicken Tikka Masala with Naan & Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Chicken%20Tikka%20Masala%20with%20Naan%20%26%20Rice.png",
     "total_price": "16.03",
-    "kcal": "649Kcal",
-    "carbs": "52g",
+    "kcal": "697Kcal",
+    "carbs": "64.2g",
     "nutrition_per_serving": {
-      "calories": "649Kcal",
-      "carbs": "52g",
-      "fat": "23g",
-      "protein": "51g",
+      "calories": "697Kcal",
+      "carbs": "64.2g",
+      "fat": "21g",
+      "protein": "61g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Chicken, Paprika, Chilli Pepper, Oregano, Garlic Powder, Olive Oil, Onion, Spinach, Sundried Tomato, Tomato Paste, Heavy Cream, Orzo, Homemade Chicken Broth, Parsley, Broccoli",
+    "ingredients": "Chicken Breast, Spices, Yogurt, Tomatoes, Onions, Coriander, Bell Peppers, Cashews, Basmati Rice, Naan, Butter",
     "is_active": true,
-    "description": "Savory chicken breast cubes baked in a creamy orzo pasta with sun-dried tomatoes and spinach, infused with rich, comforting flavors. Paired with tender broccoli florets and finished with a touch of fresh parsley for a wholesome, cozy meal.",
-    "product_id": null,
-    "allergens": "Milk, Wheat",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Mild",
-    "protien": "51g",
-    "fats": "23g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "IMML0007",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Marry Me Chicken Orzo Bake",
-    "side_title": "with Broccoli",
-    "sub_title": "Creamy comfort with main character energy",
-    "featured_text": "51g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 7,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1001,
-        "product_id": 295,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418520_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1002,
-        "product_id": 295,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418601_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1003,
-        "product_id": 295,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418607_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1004,
-        "product_id": 295,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418657_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 5,
-    "title": "Khao Soi",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418462_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "666Kcal",
-    "carbs": "55g",
-    "nutrition_per_serving": {
-      "calories": "666Kcal",
-      "carbs": "55g",
-      "fat": "39g",
-      "protein": "30g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken Breast, Ginger/Garlic Paste, Green Chilli, Coconut Milk, Vegetable Oil, Tomato, Onions, Garlic, Noodles, Lime, Green Chili, Crispy Wonton Wrappers, Cumin, Chickpea Flour, Thai Curry Paste, Lemongrass, Garam Masala",
-    "is_active": true,
-    "description": "This dish is our take on the classic Burmese dish. Rich coconut milk and chicken curry served on a bed of noodles, served with a side of crispy wonton wrappers, chilli garlic oil and fresh vegetable salsa.",
-    "product_id": "HMP00002",
-    "allergens": "Wheat, Soy",
+    "description": "Boneless chicken cooked in a decadent spiced tomato and onion based gravy served with naan and boiled basmati rice.",
+    "product_id": "HMP00096",
+    "allergens": "Milk, Tree Nuts, Wheat (Naan)",
     "product_category": "MAIN",
     "price_after_discount": "16.03",
     "category": "Mains",
     "spice_level": "Medium",
-    "protien": "30g",
-    "fats": "39g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "HMML0102",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Khao Soi",
-    "side_title": "with Crispy Wonton Wrappers",
-    "sub_title": "A noodle shop favorite with rich curry soul",
-    "featured_text": "30g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 8,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 998,
-        "product_id": 5,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418462_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 999,
-        "product_id": 5,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418465_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1000,
-        "product_id": 5,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776418468_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 2
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 104,
-    "title": "Nashville-Style Hot Chicken Sandwich",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139199_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "887Kcal",
-    "carbs": "84g",
-    "nutrition_per_serving": {
-      "calories": "887Kcal",
-      "carbs": "84g",
-      "fat": "40.5g",
-      "protein": "44g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken Breast, Wheat Burger Buns, Flour, Eggs, Buttermilk, Nashville-Style Dry Rub Seasoning, Mayo, Pickles, Vegetable Oil, Potatoes, Cabbage, Carrots, Mustard",
-    "is_active": true,
-    "description": "Spicy Nashville-style fried chicken burger served with our chef's special sauce, pickles, creamy coleslaw and potato wedges.",
-    "product_id": "HMP00104",
-    "allergens": "Milk, Wheat, Eggs, Mustard",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Spicy",
-    "protien": "44g",
-    "fats": "40.5g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "HMML0062",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Nashville-Style Hot Chicken Sandwich",
-    "side_title": "with Potato Wedges",
-    "sub_title": "Bold heat balanced with big flavor",
-    "featured_text": "44g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 9,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 931,
-        "product_id": 104,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139199_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 932,
-        "product_id": 104,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139204_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 933,
-        "product_id": 104,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139209_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 934,
-        "product_id": 104,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139212_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 74,
-    "title": "Beef Adana Kebab with Tomato Bulgur Pilaf",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1778003592_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "571Kcal",
-    "carbs": "48.41g",
-    "nutrition_per_serving": {
-      "calories": "571Kcal",
-      "carbs": "48.41g",
-      "fat": "30g",
-      "protein": "27g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Ground Beef, Olive Oil, Urfa Biber, Sumac, Cumin, Coriander, Onion, Tomato, Sweet Pepper Paste, Pomegranate Molasses, Tomatoes, Green Chili, Pul Biber, Bulgur, Turkish Peppers",
-    "is_active": true,
-    "description": "This flavourful dish originates from the southwestern regions of Turkey, succulent kebabs grilled to perfection and served with bulgur pilaf and roasted peppers with a side of Turkish ezme and garnished with sumac onions.",
-    "product_id": "HMP00071",
-    "allergens": "Sulphites, Wheat",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Medium",
-    "protien": "27g",
-    "fats": "30g",
+    "protien": "61g",
+    "fats": "21g",
     "total_price_weekly": "13.75",
     "price_after_discount_weekly": "13.75",
     "tags": [],
     "is_featured": false,
     "cuisine": "INDO-PAK",
-    "sku": "HMML0147",
-    "protein_source": "Beef",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Beef Adana Kebab",
-    "side_title": "with Tomato Bulgur Pilaf",
-    "sub_title": "Bold smoky flavor with a southwestern kick",
-    "featured_text": "Boldly spiced",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 10,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1371,
-        "product_id": 74,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1778003592_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1372,
-        "product_id": 74,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1778003596_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1373,
-        "product_id": 74,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1778003598_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1374,
-        "product_id": 74,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1778003601_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 202,
-    "title": "Southern Chili with Cornbread",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Southern-Chili-with-Cornbread.jpg",
-    "total_price": "16.03",
-    "kcal": "463Kcal",
-    "carbs": "53g",
-    "nutrition_per_serving": {
-      "calories": "463Kcal",
-      "carbs": "53g",
-      "fat": "22.5g",
-      "protein": "17g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Ground Chicken, Crushed Tomatoes, Onions, Jalapenos, Assorted Spices, Corn, Black Beans, Vegetable Oil, Cheddar Cheese, Cornbread (Cornmeal, Eggs, Milk), Cilantro, Sour Cream",
-    "is_active": true,
-    "description": "Hearty ground chicken chilli served with jalapeno cornbread, sour cream and cilantro.",
-    "product_id": "HMML0047",
-    "allergens": "Egg, Milk",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Medium",
-    "protien": "17g",
-    "fats": "22.5g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "HMML0047",
+    "sku": "HMML0018",
     "protein_source": "Chicken",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Southern Chili",
-    "side_title": "with Cornbread",
-    "sub_title": "Deep, smoky comfort with a satisfying kick",
-    "featured_text": "Southern comfort classic",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 11,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 249,
-        "product_id": 202,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Southern-Chili-with-Cornbread.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 203,
-    "title": "Korean Braised Beef",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Korean-Braised-Beef.jpg",
-    "total_price": "16.03",
-    "kcal": "500Kcal",
-    "carbs": "28g",
-    "nutrition_per_serving": {
-      "calories": "500Kcal",
-      "carbs": "28g",
-      "fat": "40g",
-      "protein": "30g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Beef Chuck, Garlic, Onion, Bok Choy, Soy Sauce, Rice Vinegar, Sesame Seeds, Green Onion, Potatoes, Butter, Heavy Cream, Salt, Black Pepper, Sesame Oil, Brown Sugar, Gochugang, Beef Broth, Cornstarch, Vegetable Oil",
-    "is_active": true,
-    "description": "Tender, slow-braised beef infused with a savory-sweet soy glaze, paired with creamy mashed potatoes and crisp, garlicky saut\u00e9ed bok choy for a harmonious blend of flavors and textures.",
-    "product_id": "HMML0187",
-    "allergens": "Soy, Sesame, Sulphites",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Mild",
-    "protien": "30g",
-    "fats": "40g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "HMML0187",
-    "protein_source": "Beef",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Korean Braised Beef",
-    "side_title": "with Mashed Potatoes & Bok Choy",
-    "sub_title": "Sweet soy depth with tender, slow braised richness",
-    "featured_text": "30g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 12,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 247,
-        "product_id": 203,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Korean-Braised-Beef.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 7,
-    "title": "Authentic Nihari with Naan",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1779246263_PLACEHOLDER.png",
-    "total_price": "16.03",
-    "kcal": "800Kcal",
-    "carbs": "70g",
-    "nutrition_per_serving": {
-      "calories": "800Kcal",
-      "carbs": "70g",
-      "fat": "35g",
-      "protein": "45g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Beef, Flour, Onions, Cilantro, Tomatoes, Vegetable Oil, Ginger, Garlic, Spices (Cumin, Turmeric, Cinnamon, Cardamom, Chili Powder, Garam Masala)",
-    "is_active": true,
-    "description": "Boneless beef finely cut into cubes marinated with traditional herbs and spices, cooked into a mouth watering stew, served with naan and freshly made rice.",
-    "product_id": "HMP00004",
-    "allergens": "Wheat",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Spicy",
-    "protien": "45g",
-    "fats": "35g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "INDO-PAK",
-    "sku": "HMML0034",
-    "protein_source": "Beef",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Authentic Nihari",
-    "side_title": "with Naan",
-    "sub_title": "Bold heat balanced with big flavor",
-    "featured_text": "45g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 13,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1438,
-        "product_id": 7,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1779246263_PLACEHOLDER.png",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 37,
-    "title": "Hyderabadi Biryani with Chicken 65",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775683319_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "0Kcal",
-    "carbs": "0g",
-    "nutrition_per_serving": {
-      "calories": "0Kcal",
-      "carbs": "0g",
-      "fat": "0g",
-      "protein": "0g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken, Basmati rice, Yogurt, Onions, Parsley, Cilantro, Tomatoes, Sesame Seeds, Vegetable Oil, Ginger, Garlic, Mint, Spices (Cumin, Turmeric, Cinnamon, Cardamom, Chili Powder, Garam Masala)",
-    "is_active": true,
-    "description": "Homestyle Hyderabadi layered biryani cooked with traditional spices and basmati rice, served with chicken 65 and mirchi ka salan.",
-    "product_id": "HMP00034",
-    "allergens": "Milk, Sesame, Peanut",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Medium",
-    "protien": "0g",
-    "fats": "0g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "INDO-PAK",
-    "sku": "HMML0074",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Hyderabadi Biryani",
-    "side_title": "with Chicken 65",
-    "sub_title": "A royal feast of layered spice and fragrance",
-    "featured_text": "Boldly spiced",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 14,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1427,
-        "product_id": 37,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775683319_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1428,
-        "product_id": 37,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775683323_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1429,
-        "product_id": 37,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775683332_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1430,
-        "product_id": 37,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775683621_CLOSEUP 3 - VARIED2.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 291,
-    "title": "Bulgogi Chicken with Brown Rice",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776484520_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "550Kcal",
-    "carbs": "50g",
-    "nutrition_per_serving": {
-      "calories": "550Kcal",
-      "carbs": "50g",
-      "fat": "24g",
-      "protein": "30g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Boneless Chicken Thighs, Corn Starch, Sesame Oil, Soy Sauce, Gochujang, Ketchup, Ginger, Garlic, Green Onion, Corn, Butter, Onion, Seasoning, Sesame Seeds, Brown Rice, Carrots, Lemon, Sugar, Vinegar",
-    "is_active": true,
-    "description": "Tender sliced chicken thighs glazed in a savory-sweet bulgogi hibachi sauce, served with nutty brown rice. Paired with roasted carrots and spicy garlic grilled corn for a bold, balanced meal. Finished with a sprinkle of black and white sesame seeds and fresh green onion for a pop of flavor and texture. A Korean-inspired favorite with a wholesome twist.",
-    "product_id": null,
-    "allergens": "Soy, Sesame, Sulphites, Milk, Wheat Gluten",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Mild",
-    "protien": "30g",
-    "fats": "24g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "IMML0002",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Bulgogi Chicken",
-    "side_title": "with Brown Rice",
-    "sub_title": "Sweet heat and umami done the Korean way",
-    "featured_text": "30g protein",
+    "short_title": "Chicken Tikka Masala",
+    "side_title": "with Naan & Rice",
+    "sub_title": "Creamy comfort with a satisfying finish",
+    "featured_text": "61g protein",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
@@ -1182,30 +1278,161 @@
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1093,
-        "product_id": 291,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776484520_FLATLAY - PLATED - STYLED.png",
+        "id": 306,
+        "product_id": 96,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Chicken%20Tikka%20Masala%20with%20Naan%20%26%20Rice.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 106,
+    "title": "Chicken Marsala",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Chicken%20Marsala.jpg",
+    "total_price": "16.03",
+    "kcal": "503Kcal",
+    "carbs": "40g",
+    "nutrition_per_serving": {
+      "calories": "503Kcal",
+      "carbs": "40g",
+      "fat": "20g",
+      "protein": "45g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Chicken Breast, Flour, Butter, Heavy Cream, Milk, Mushrooms, Mozzarella Cheese, Potatoes, Green Beans, Eggs",
+    "is_active": true,
+    "description": "Our Chicken Marsala is a delightful twist on the traditional Italian scaloppini. This beloved dish has been a family favorite since the 19th century. We prepare it by cooking tender, boneless chicken breasts in a rich cream sauce with mushrooms. Served with mashed potatoes and saut\u00e9ed green beans, it's a timeless classic that continues to please.",
+    "product_id": "HMP00106",
+    "allergens": "Egg, Wheat, Milk, Soy",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Mild",
+    "protien": "45g",
+    "fats": "20g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ITALIAN",
+    "sku": "HMML0156",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Chicken Marsala",
+    "side_title": "with Mashed Potatoes & Green Beans",
+    "sub_title": "Creamy comfort with a satisfying finish",
+    "featured_text": "45g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 16,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 105,
+        "product_id": 106,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Chicken%20Marsala.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 158,
+    "title": "Thai Chicken Curry Meatballs with Cilantro Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776478718_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "451Kcal",
+    "carbs": "38.4g",
+    "nutrition_per_serving": {
+      "calories": "451Kcal",
+      "carbs": "38.4g",
+      "fat": "14.6g",
+      "protein": "40.7g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Ground Chicken, Vegetable Oil, Ginger, Garlic, Onion, Lemongrass, Kefir Lime Leaves, Coconut Milk, Green Curry Paste, Eggplant, Red Bell Pepper, Chicken Stock, Lime, Basmati Rice, Cinnamon, Cloves, Bay Leaves, Cilantro",
+    "is_active": true,
+    "description": "Indulge in our Thai Chicken Meatballs, bursting with flavour and perfectly paired with fragrant cilantro rice. The dish features juicy meatballs tossed with vibrant red roasted bell peppers and drizzled with a rich green curry sauce for an extra kick. Finished with a hint of ginger and a wedge of lime, this delightful meal offers a delicious fusion of Thai flavours that will transport your taste buds!",
+    "product_id": "HMM00158",
+    "allergens": "Soy, Sulphites",
+    "product_category": "HEALTHY",
+    "price_after_discount": "16.03",
+    "category": "Nutritionist Approved",
+    "spice_level": "Mild",
+    "protien": "40.7g",
+    "fats": "14.6g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ASIAN",
+    "sku": "HMML0172",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Thai Chicken Curry Meatballs",
+    "side_title": "with Cilantro Rice",
+    "sub_title": "Bright zesty flavor that wakes up every bite",
+    "featured_text": "41g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "nutritionist-approved"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 17,
+    "formatted_collection_tags": [
+      {
+        "name": "nutritionist-approved",
+        "title": "Nutritionist Approved"
+      }
+    ],
+    "images": [
+      {
+        "id": 1065,
+        "product_id": 158,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776478718_FLATLAY - PLATED - STYLED.png",
         "is_featured": true,
         "sort_order": 0
       },
       {
-        "id": 1094,
-        "product_id": 291,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776484527_CLOSEUP 1 - PROTEIN.png",
+        "id": 1066,
+        "product_id": 158,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776478721_CLOSEUP 1 - PROTEIN.png",
         "is_featured": false,
         "sort_order": 1
       },
       {
-        "id": 1095,
-        "product_id": 291,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776484530_CLOSEUP 2 - SIDES.png",
+        "id": 1067,
+        "product_id": 158,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776478729_CLOSEUP 2 - SIDES.png",
         "is_featured": false,
         "sort_order": 2
       },
       {
-        "id": 1096,
-        "product_id": 291,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776484533_CLOSEUP 3 - VARIED.png",
+        "id": 1068,
+        "product_id": 158,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776478732_CLOSEUP 3 - VARIED.png",
         "is_featured": false,
         "sort_order": 3
       }
@@ -1215,61 +1442,1276 @@
     }
   },
   {
-    "id": 32,
-    "title": "Honey Mustard Chicken Sandwich",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/HoneyMustardSandwich.jpg",
-    "total_price": "6.00",
-    "kcal": "430Kcal",
-    "carbs": "44g",
+    "id": 331,
+    "title": "Beef Stir Fry with Brown Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1767014907_Screen Shot 2025-12-29 at 8.27.48 AM.png",
+    "total_price": "18.00",
+    "kcal": "620Kcal",
+    "carbs": "62g",
     "nutrition_per_serving": {
-      "calories": "430Kcal",
-      "carbs": "44g",
-      "fat": "14g",
-      "protein": "34g",
+      "calories": "620Kcal",
+      "carbs": "62g",
+      "fat": "30g",
+      "protein": "29g",
+      "sodium": "800mg",
+      "fiber": "7g",
+      "saturated_fat": null
+    },
+    "ingredients": "Ground Beef, Zucchini, Mushrooms, Carrots, BBQ Sauce, Garlic, Mustard Flour, Soy Sauce, Maple Syrup, Garlic, Sesame Oil, Green Onion, Ginger, Brown Rice  Cauliflower, Olive Oil, Salt, Sesame Seeds",
+    "is_active": true,
+    "description": "<p>A fragrant ground beef stir fry layered with tender zucchini, carrots, and earthy mushrooms, accompanied by oven-roasted cauliflower and wholesome brown rice. Finished with sesame seeds and green onion.</p>",
+    "product_id": null,
+    "allergens": "Wheat, Soy, Sesame, Mustard, Sulphites",
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "29g",
+    "fats": "30g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ASIAN",
+    "sku": "IMML0022",
+    "protein_source": "Beef",
+    "sodium": "800mg",
+    "fiber": "7g",
+    "saturated_fat": null,
+    "short_title": "Beef Stir Fry",
+    "side_title": "with Brown Rice",
+    "sub_title": "Smoky savory goodness done right",
+    "featured_text": "Wok classic",
+    "show_heating_details": true,
+    "collection_tags": [
+      "protein-plus"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 18,
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
+    "images": [
+      {
+        "id": 1553,
+        "product_id": 331,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1767014907_Screen Shot 2025-12-29 at 8.27.48 AM.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 332,
+    "title": "Slow Cooked Birria Beef with Wild Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1767018463_Screen Shot 2025-12-29 at 9.27.23 AM.png",
+    "total_price": "18.00",
+    "kcal": "890Kcal",
+    "carbs": "94g",
+    "nutrition_per_serving": {
+      "calories": "890Kcal",
+      "carbs": "94g",
+      "fat": "20g",
+      "protein": "92g",
+      "sodium": "1210mg",
+      "fiber": "7g",
+      "saturated_fat": null
+    },
+    "ingredients": "Wild Rice, Boneless Beef, Onion,  Garlic, Black Pepper, Salt, Corn,  Jalapenos, Cilantro, Lemon Juice, Lime Juice, Salt, Black Beans, Consomm\u00e9, Tomatoes, Green Onion, Salt, Tomato, Chili Pepper, Cider Vinegar, Sugar, Oregano, Allspice, Bay Leaf, Cinnamon",
+    "is_active": true,
+    "description": "<p>Tender birria beef infused with deep, smoky spices, paired with hearty wild rice. A gourmet take on a traditional favorite with rich, indulgent flavor.</p>",
+    "product_id": null,
+    "allergens": null,
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "92g",
+    "fats": "20g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "MEXICAN",
+    "sku": "IMML0039",
+    "protein_source": "Beef",
+    "sodium": "1210mg",
+    "fiber": "7g",
+    "saturated_fat": null,
+    "short_title": "Slow Cooked Birria Beef",
+    "side_title": "with Wild Rice",
+    "sub_title": "Smoky savory goodness done right",
+    "featured_text": "92g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "protein-plus"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 19,
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
+    "images": [
+      {
+        "id": 1552,
+        "product_id": 332,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1767018463_Screen Shot 2025-12-29 at 9.27.23 AM.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 210,
+    "title": "Chicken Casserole",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Chicken-Casserole-1-1.jpg",
+    "total_price": "16.03",
+    "kcal": "603Kcal",
+    "carbs": "85g",
+    "nutrition_per_serving": {
+      "calories": "603Kcal",
+      "carbs": "85g",
+      "fat": "12.6g",
+      "protein": "58g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Ciabatta Sandwich Rolls, Chicken, Onion, Mayonnaise, Sugars (honey), Olive Oil, Lemon Juice, Paprika, Apple Cider Vinegar, Tahini (Sesame Seeds), Black Pepper, Garlic Powder, Tomatoes, Garlic, Onion Powder, Dill, Parsley, Mustard, Chives",
+    "ingredients": "Chicken Breast, Butter, Flour, Garlic, Onion, Carrot, Corn, Peas, Broccoli, Heavy Cream, Milk, Thyme, Rosemary, Mozzerella Cheese, Cheddar Cheese, Potatoes, Paprika, Corn Flour, Vegetable Oil, Sunflower Seeds, Flax Seeds, Poppy Seeds, Sweet Potato, Cornstarch, Chia Seeds, Salt, Black Pepper",
     "is_active": true,
-    "description": "Savour our Honey Mustard Chicken Sandwich! Tender chicken on a ciabatta roll with sundried tomatoes and pepperoncini peppers, all topped with a tangy honey mustard sauce.",
-    "product_id": "HMP00029",
-    "allergens": "Milk, Egg, Wheat, Mustard, Sesame",
-    "product_category": "SANDWICHES_AND_WRAPS",
-    "price_after_discount": "6.00",
-    "category": "Sandwiches & Wraps",
-    "spice_level": "N/A",
-    "protien": "34g",
-    "fats": "14g",
-    "total_price_weekly": "6.00",
-    "price_after_discount_weekly": "6.00",
+    "description": "A comforting and hearty dish featuring tender chunks of chicken breast paired with a medley of mixed vegetables in a flavorful casserole base. Served with perfectly roasted potatoes, and garnished with fresh parsley.",
+    "product_id": "HMML0193",
+    "allergens": "Milk, Wheat",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Mild",
+    "protien": "58g",
+    "fats": "12.6g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
     "tags": [],
     "is_featured": false,
     "cuisine": "WESTERN",
-    "sku": "IMSW0002",
+    "sku": "HMML0193",
     "protein_source": "Chicken",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Honey Mustard Chicken Sandwich",
-    "side_title": "in To-Go Box",
-    "sub_title": null,
-    "featured_text": "34g protein",
+    "short_title": "Chicken Casserole",
+    "side_title": "with Roasted Potatoes",
+    "sub_title": "Creamy comfort with a satisfying finish",
+    "featured_text": "58g protein",
     "show_heating_details": true,
     "collection_tags": [],
     "meal_type": [
-      "SANDWICH-WRAPS"
+      "LUNCH-DINNER"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 16,
+    "sort_order": 20,
     "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1555,
-        "product_id": 32,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/HoneyMustardSandwich.jpg",
+        "id": 151,
+        "product_id": 210,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Chicken-Casserole-1-1.jpg",
         "is_featured": true,
         "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 317,
+    "title": "Shrimp Karahi with Naan & Rice",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1755721220_Screen Shot 2025-08-20 at 4.18.48 PM.png",
+    "total_price": "16.03",
+    "kcal": "484Kcal",
+    "carbs": "55.4g",
+    "nutrition_per_serving": {
+      "calories": "484Kcal",
+      "carbs": "55.4g",
+      "fat": "22g",
+      "protein": "32g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Vegetable Oil, Garlic/Ginger Paste, Green Chili, Onion, Tomato, Black Pepper, Coriander, Cumin, Kashmiri Red Chili, Salt, Shrimp, Basmati Rice, Turmeric, Garam Masala, Chili Flakes, Kasoori Methi, Wheat Naan (Wheat Flour, Oil, Water, Salt)",
+    "is_active": true,
+    "description": "<p>Succulent shrimp simmered in a rich, spiced Karahi gravy, served with fragrant white rice and soft naan</p>",
+    "product_id": null,
+    "allergens": "Crustaceans and Molluscs, Wheat",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Medium",
+    "protien": "32g",
+    "fats": "22g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "INDO-PAK",
+    "sku": "HMML0022",
+    "protein_source": "Seafood",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Shrimp Karahi",
+    "side_title": "with Naan & Rice",
+    "sub_title": "Bold heat balanced with big flavor",
+    "featured_text": "32g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 21,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 205,
+        "product_id": 317,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1755721220_Screen Shot 2025-08-20 at 4.18.48 PM.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 373,
+    "title": "Jerk Chicken with Grilled Pineapple Salsa",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413621_FLATLAY - PLATED - STYLED.png",
+    "total_price": "18.00",
+    "kcal": "550Kcal",
+    "carbs": "85g",
+    "nutrition_per_serving": {
+      "calories": "550Kcal",
+      "carbs": "85g",
+      "fat": "45g",
+      "protein": "41g",
+      "sodium": "180mg",
+      "fiber": "9g",
+      "saturated_fat": null
+    },
+    "ingredients": "Basmati Rice, Cilantro,  Black Beans, Pineapple, Tomatoes, Jalapenos, Honey, Red Peppers, Onion, Green Onion, Lime, Garlic, Salt, Black Pepper, Cumin, Chicken Breast, Jerk Marinade, Tomato, Ketchup, Ginger, Soy Sauce, Scotch Bonnet, Lemon, Green Chilli, Worcestershire Sauce, Thyme, Browning Liquid",
+    "is_active": true,
+    "description": "<p>Smoky jerk-spiced chicken served with fragrant cilantro rice and a bright pineapple and black bean salsa. A vibrant, tropical balance of heat, sweetness, and zest in a refined, nourishing bowl.</p>",
+    "product_id": null,
+    "allergens": "Fish, Wheat, Soy, Sulphites, Wheat Gluten",
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "41g",
+    "fats": "45g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "WESTERN",
+    "sku": "IMML0032",
+    "protein_source": "Chicken",
+    "sodium": "180mg",
+    "fiber": "9g",
+    "saturated_fat": null,
+    "short_title": "Jerk Chicken",
+    "side_title": "with Grilled Pineapple Salsa",
+    "sub_title": "Smoky savory goodness done right",
+    "featured_text": "41g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "protein-plus"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 22,
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
+    "images": [
+      {
+        "id": 1387,
+        "product_id": 373,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413621_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 1388,
+        "product_id": 373,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413623_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 1389,
+        "product_id": 373,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413625_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 1390,
+        "product_id": 373,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776413627_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 99,
+    "title": "Reshmi Kebab with Rice and Chutney",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776408792_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "720Kcal",
+    "carbs": "32g",
+    "nutrition_per_serving": {
+      "calories": "720Kcal",
+      "carbs": "32g",
+      "fat": "58g",
+      "protein": "45g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Ground Chicken, Baking Powder, White Pepper, Salt, Cumin, Coriander, Turmeric, Chicken Bouillon, Red Chili Powder, Kashmiri Chili, Garam Masala, Red Pepper Flakes, Kasuri Methi, Chickpea Flour, Basmati Rice, Lemon, Mint, Coriander, Bell Pepper, Green Beans, Peanuts, Curry Leaves, Mustard, Carrot",
+    "is_active": true,
+    "description": "Tender and juicy ground chicken kebabs, seasoned with classic South Asian spices, grilled to perfection. Served with flavorful Indian-style fried rice loaded with bell peppers, green peas, and carrots, and paired with a refreshing mint chutney for the perfect finishing touch.",
+    "product_id": "HMP00099",
+    "allergens": "Peanuts, Mustard",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Medium",
+    "protien": "45g",
+    "fats": "58g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "INDO-PAK",
+    "sku": "HMML0093",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Reshmi Kebab",
+    "side_title": "with Rice and Chutney",
+    "sub_title": "Char grilled flavor with a keto edge",
+    "featured_text": "45g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 23,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 750,
+        "product_id": 99,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776408792_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 751,
+        "product_id": 99,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776408856_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 752,
+        "product_id": 99,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776408862_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 753,
+        "product_id": 99,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776408866_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 306,
+    "title": "Mushroom Pepper Steak with Garlic Sesame Noodles",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Mushroom-Pepper-Steak-with-Garlic-Sesame-Noodles.jpg",
+    "total_price": "16.03",
+    "kcal": "798Kcal",
+    "carbs": "83.6g",
+    "nutrition_per_serving": {
+      "calories": "798Kcal",
+      "carbs": "83.6g",
+      "fat": "29.7g",
+      "protein": "46.8g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Beef, Soy Sauce, Broth, Cornstarch, Sugar, Tomatoes, Vegetable Oil, Assorted Bell Peppers, Onion, Garlic, Green Onion, Noodles, Oyster Sauce",
+    "is_active": true,
+    "description": "Tender, saut\u00e9ed beef paired with a vibrant mix of bell peppers, mushrooms, and onions. Served over garlic sesame noodles and garnished with fresh green onions.",
+    "product_id": null,
+    "allergens": "Soy, Sesame, Wheat Gluten",
+    "product_category": "MAIN",
+    "price_after_discount": "16.03",
+    "category": "Mains",
+    "spice_level": "Mild",
+    "protien": "46.8g",
+    "fats": "29.7g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "Drinks",
+    "sku": "HMML0200",
+    "protein_source": "Beef",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Mushroom Pepper Steak",
+    "side_title": "with Garlic Sesame Noodles",
+    "sub_title": "A sizzling noodle bowl with steakhouse swagger",
+    "featured_text": "46g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 24,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 323,
+        "product_id": 306,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Mushroom-Pepper-Steak-with-Garlic-Sesame-Noodles.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 401,
+    "title": "Herb Shrimp with Cajun Potato, Corn & Green Beans",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776797656_3-90.jpg",
+    "total_price": "18.00",
+    "kcal": "480Kcal",
+    "carbs": "49g",
+    "nutrition_per_serving": {
+      "calories": "480Kcal",
+      "carbs": "49g",
+      "fat": "14g",
+      "protein": "41g",
+      "sodium": "800mg",
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Shrimp, Butter, Garlic, Oregano, Potatoes, Olive Oil, Cajun Spice Blend (paprika, celery, garlic, basil, thyme, white pepper, red pepper, parsley, oregano)), Green Beans, Corn, Onion, Jalapenos, Cilantro, Lemon Juice, Lime Juice, Salt, Black Pepper",
+    "is_active": true,
+    "description": "<p>Garlic-and-herb grilled shrimp with Cajun-roasted potatoes, charred green beans, and zesty corn salsa. A bright, flavorful bowl with a touch of spice and fresh, aromatic notes.</p>",
+    "product_id": null,
+    "allergens": "Crustaceans And Mollusks",
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "41g",
+    "fats": "14g",
+    "total_price_weekly": "15.43",
+    "price_after_discount_weekly": "15.43",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "WESTERN",
+    "sku": "IMML0025",
+    "protein_source": "Seafood",
+    "sodium": "800mg",
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Herb Shrimp",
+    "side_title": "with Cajun Potato, Corn & Green Beans",
+    "sub_title": null,
+    "featured_text": "41g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "protein-plus"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 25,
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
+    "images": [
+      {
+        "id": 1189,
+        "product_id": 401,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776797656_3-90.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 400,
+    "title": "Soy Lime Salmon with Edamame & Garlic Hash",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776796568_6-90.jpg",
+    "total_price": "18.00",
+    "kcal": "810Kcal",
+    "carbs": "61g",
+    "nutrition_per_serving": {
+      "calories": "810Kcal",
+      "carbs": "61g",
+      "fat": "46g",
+      "protein": "42g",
+      "sodium": "860mg",
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Potatoes, Olive Oil, Garlic, Onion Powder, Salt, Oregano, Basil, Salmon, Limes, Soy Sauce, Brown Sugar, Sesame Oil, Scallions, Chili Powder, Black Pepper, Carrots, Edamame, Orange Juice, Sesame Seeds, Agave Nectar, Lime Juice, Ginger, Cilantro, Black Pepper",
+    "is_active": true,
+    "description": "<p>Soy-lime glazed salmon layered over creamy garlic mash, paired with ginger-infused carrots and edamame, and finished with black and white sesame and fresh green onion.</p>",
+    "product_id": null,
+    "allergens": "Fish, Soy, Sesame, Sulfites",
+    "product_category": "PROTEINPLUS",
+    "price_after_discount": "18.00",
+    "category": "Protein Plus",
+    "spice_level": "Mild",
+    "protien": "42g",
+    "fats": "46g",
+    "total_price_weekly": "15.30",
+    "price_after_discount_weekly": "15.30",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ASIAN",
+    "sku": "IMML0029",
+    "protein_source": "Seafood",
+    "sodium": "860mg",
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "with Edamame & Garlic Hash",
+    "side_title": "with Edamame & Garlic Hash",
+    "sub_title": null,
+    "featured_text": "42g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "protein-plus"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 26,
+    "formatted_collection_tags": [
+      {
+        "name": "protein-plus",
+        "title": "Protein Plus"
+      }
+    ],
+    "images": [
+      {
+        "id": 1184,
+        "product_id": 400,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776796568_6-90.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 217,
+    "title": "Tiramisu Overnight Oats",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/healthy/Tiramisu%20overnight%20Oats.jpg",
+    "total_price": "8.50",
+    "kcal": "530Kcal",
+    "carbs": "61g",
+    "nutrition_per_serving": {
+      "calories": "530Kcal",
+      "carbs": "61g",
+      "fat": "26g",
+      "protein": "14.6g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Rolled Oats, Chia Seeds, Coffee, Almond Milk, Coconut Cream, Maple Syrup, Cocoa Powder, Vanilla Essence, Salt",
+    "is_active": true,
+    "description": "A decadent twist on the classic dessert, these Tiramisu Overnight Oats are rich and creamy, with layers of coffee-soaked oats, smooth coconut cream, and a hint of cocoa. Sweetened with maple syrup and infused with vanilla, it\u2019s a luxurious, indulgent breakfast that brings the flavors of tiramisu to your morning.",
+    "product_id": "HMML0200",
+    "allergens": "Tree Nuts",
+    "product_category": "ALL_DAY_BREAKFAST",
+    "price_after_discount": "8.50",
+    "category": "Breakfast",
+    "spice_level": "N/A",
+    "protien": "14.6g",
+    "fats": "26g",
+    "total_price_weekly": "8.25",
+    "price_after_discount_weekly": "8.25",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "Breakfast Jars",
+    "sku": "HMHL0200",
+    "protein_source": null,
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Tiramisu Overnight Oats",
+    "side_title": "with Coconut Cream",
+    "sub_title": "Creamy grab and go fuel for busy mornings",
+    "featured_text": "Breakfast favorite",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "BREAKFAST"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 28,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 421,
+        "product_id": 217,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/healthy/Tiramisu%20overnight%20Oats.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 218,
+    "title": "Mango Coconut Vanilla Chia Pudding",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/healthy/mango_coconut_pudding_2.png",
+    "total_price": "8.50",
+    "kcal": "374Kcal",
+    "carbs": "34.4g",
+    "nutrition_per_serving": {
+      "calories": "374Kcal",
+      "carbs": "34.4g",
+      "fat": "23.4g",
+      "protein": "10g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Whole Milk, Chia Seeds, Coconut Milk, Vanilla Essence, Mango Puree, Coconut Flakes",
+    "is_active": true,
+    "description": "Coconut Mango Vanilla Chia Pudding is a tropical, creamy treat made with chia seeds soaked in coconut milk and a touch of vanilla, creating a rich, smooth base. Topped with sweet, mango puree, it\u2019s a refreshing, naturally sweet dessert or breakfast that's both indulgent and nourishing.",
+    "product_id": "HMSN0001",
+    "allergens": "Milk",
+    "product_category": "ALL_DAY_BREAKFAST",
+    "price_after_discount": "8.50",
+    "category": "Breakfast",
+    "spice_level": "N/A",
+    "protien": "10g",
+    "fats": "23.4g",
+    "total_price_weekly": "8.25",
+    "price_after_discount_weekly": "8.25",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "Breakfast Jars",
+    "sku": "HMSN0001",
+    "protein_source": null,
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Mango Coconut Vanilla Chia Pudding",
+    "side_title": "with Chia Seeds",
+    "sub_title": "Creamy tropical sweetness with feel good ingredients",
+    "featured_text": "Plant powered",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "BREAKFAST"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 29,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 422,
+        "product_id": 218,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/healthy/mango_coconut_pudding_2.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 200,
+    "title": "Breakfast Burrito",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Breakfast%20Burrito.jpg",
+    "total_price": "15.30",
+    "kcal": "560Kcal",
+    "carbs": "72g",
+    "nutrition_per_serving": {
+      "calories": "560Kcal",
+      "carbs": "72g",
+      "fat": "28g",
+      "protein": "18g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Wheat Tortilla, Scrambled Eggs, Bell Peppers, Onions, Black Beans, Tomatoes, Cilantro, Cheddar Cheese, Baby Carrots",
+    "is_active": true,
+    "description": "Hearty breakfast burrito served with hot sauce and crunchy baby carrots.",
+    "product_id": "HMML0057",
+    "allergens": "Egg, Milk, Wheat",
+    "product_category": "ALL_DAY_BREAKFAST",
+    "price_after_discount": "15.30",
+    "category": "Breakfast",
+    "spice_level": "N/A",
+    "protien": "18g",
+    "fats": "28g",
+    "total_price_weekly": "13.25",
+    "price_after_discount_weekly": "13.25",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "MEXICAN",
+    "sku": "HMML0057",
+    "protein_source": "Egg",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Breakfast Burrito",
+    "side_title": "with Baby Carrots",
+    "sub_title": "Savory cheesy comfort made craveable",
+    "featured_text": "Breakfast Stable",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "BREAKFAST"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 30,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 234,
+        "product_id": 200,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Breakfast%20Burrito.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 197,
+    "title": "Chocolate & Nut Smoothie Bowl",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Chocolate%20%26%20Nut%20Smoothie%20Bowl.jpg",
+    "total_price": "18.33",
+    "kcal": "390Kcal",
+    "carbs": "16g",
+    "nutrition_per_serving": {
+      "calories": "390Kcal",
+      "carbs": "16g",
+      "fat": "13g",
+      "protein": "19g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Banana, Blueberry, Coconut Milk, Cauliflower, Peanut Butter, Protein Powder, Cacao Powder",
+    "is_active": true,
+    "description": "Chocolatey smoothie bowl served with peanut butter, almond granola and blueberries",
+    "product_id": "HMKT0025",
+    "allergens": "Peanuts, Tree Nuts",
+    "product_category": "ALL_DAY_BREAKFAST",
+    "price_after_discount": "18.33",
+    "category": "Breakfast",
+    "spice_level": "Mild",
+    "protien": "19g",
+    "fats": "13g",
+    "total_price_weekly": "15.75",
+    "price_after_discount_weekly": "15.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "Drinks",
+    "sku": "HMKT0025",
+    "protein_source": null,
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Chocolate & Nut Smoothie Bowl",
+    "side_title": "with Almond Granola",
+    "sub_title": "Chocolatey keto fuel that tastes like dessert",
+    "featured_text": "Sweet treat",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "BREAKFAST"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 31,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 423,
+        "product_id": 197,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Chocolate%20%26%20Nut%20Smoothie%20Bowl.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 199,
+    "title": "Cinnamon Roll Pancakes",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415583_FLATLAY - PLATED - STYLED.png",
+    "total_price": "15.30",
+    "kcal": "435Kcal",
+    "carbs": "70g",
+    "nutrition_per_serving": {
+      "calories": "435Kcal",
+      "carbs": "70g",
+      "fat": "15g",
+      "protein": "5.7g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Flour, Milk, Oil, Butter, Brown Sugar, Cinnamon, Powdered Sugar, Cream Cheese, Butter, Eggs, Vanilla",
+    "is_active": true,
+    "description": "Decadent fluffy pancakes flavored with cinnamon and sugar served with a cream cheese glaze.",
+    "product_id": "HMML0110",
+    "allergens": "Egg, Milk, Wheat",
+    "product_category": "ALL_DAY_BREAKFAST",
+    "price_after_discount": "15.30",
+    "category": "Breakfast",
+    "spice_level": "N/A",
+    "protien": "5.7g",
+    "fats": "15g",
+    "total_price_weekly": "13.25",
+    "price_after_discount_weekly": "13.25",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "BREAKFAST",
+    "sku": "HMML0110",
+    "protein_source": null,
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Cinnamon Roll Pancakes",
+    "side_title": "with Cream Cheese Glaze",
+    "sub_title": "Fluffy stack happiness in every bite",
+    "featured_text": "Morning favorite",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "BREAKFAST"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 32,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 864,
+        "product_id": 199,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415583_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 865,
+        "product_id": 199,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415586_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 866,
+        "product_id": 199,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415588_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 867,
+        "product_id": 199,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415589_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 138,
+    "title": "Acai Bowl",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415894_FLATLAY - PLATED - STYLED.png",
+    "total_price": "8.50",
+    "kcal": "387Kcal",
+    "carbs": "60g",
+    "nutrition_per_serving": {
+      "calories": "387Kcal",
+      "carbs": "60g",
+      "fat": "16.8g",
+      "protein": "5.8g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Acai, Banana, Almonds, Coconut Flakes, Peanut Butter, Strawberries, Raspberries, Blueberries, Blackberries, Milk Chocolate",
+    "is_active": true,
+    "description": "Treat yourself to our refreshing Acai Bowl! Topped with crunchy almonds, coconut flakes, creamy peanut butter, fresh strawberries, and a sprinkle of chocolate chips, it's a deliciously satisfying and healthy snack.",
+    "product_id": "HMP00138",
+    "allergens": "Tree Nut, Peanut, Milk",
+    "product_category": "ALL_DAY_BREAKFAST",
+    "price_after_discount": "8.50",
+    "category": "Breakfast",
+    "spice_level": "N/A",
+    "protien": "5.8g",
+    "fats": "16.8g",
+    "total_price_weekly": "8.25",
+    "price_after_discount_weekly": "8.25",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "CONTINENTAL",
+    "sku": "IMSN0004",
+    "protein_source": null,
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Acai Bowl",
+    "side_title": "with Peanut Butter & Strawberries",
+    "sub_title": "A refreshing bowl bursting with berry goodness",
+    "featured_text": "Morning favorite",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "BREAKFAST"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 33,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 868,
+        "product_id": 138,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415894_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 869,
+        "product_id": 138,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415904_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 870,
+        "product_id": 138,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415907_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 871,
+        "product_id": 138,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415909_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 111,
+    "title": "(Keto) Creamy Cajun Chicken over Zucchini Noodles",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Creamy%20Cajun%20Chicken%20over%20Zucchini%20Noodles.jpg",
+    "total_price": "18.33",
+    "kcal": "440Kcal",
+    "carbs": "12g",
+    "nutrition_per_serving": {
+      "calories": "440Kcal",
+      "carbs": "12g",
+      "fat": "23g",
+      "protein": "48g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Chicken breast, Cajun seasoning, Heavy cream, Cream cheese, Garlic, Olive oil, Bell peppers, Onions, Zoodles",
+    "is_active": true,
+    "description": "Cajun spiced chicken breast served with a creamy sauce on top of zoodles (zucchini noodles).",
+    "product_id": "HMP00111",
+    "allergens": "Milk",
+    "product_category": "KETO",
+    "price_after_discount": "18.33",
+    "category": "Keto",
+    "spice_level": "Mild",
+    "protien": "48g",
+    "fats": "23g",
+    "total_price_weekly": "15.75",
+    "price_after_discount_weekly": "15.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ASIAN",
+    "sku": "HMKT0013",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Creamy Cajun Chicken",
+    "side_title": "with Zucchini Noodles",
+    "sub_title": "Italian comfort with savory depth",
+    "featured_text": "48g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "keto"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 35,
+    "formatted_collection_tags": [
+      {
+        "name": "keto",
+        "title": "Keto"
+      }
+    ],
+    "images": [
+      {
+        "id": 266,
+        "product_id": 111,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Creamy%20Cajun%20Chicken%20over%20Zucchini%20Noodles.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 194,
+    "title": "High Protein Chicken Bolognese",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/High_Protein_Chicken_Bolognese.jpg",
+    "total_price": "16.03",
+    "kcal": "315Kcal",
+    "carbs": "15g",
+    "nutrition_per_serving": {
+      "calories": "315Kcal",
+      "carbs": "15g",
+      "fat": "10.8g",
+      "protein": "42.4g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Ground Chicken, Vegetable Oil, Onion, Garlic, Tomato Paste, Crushed Tomatoes, Carrots, Thyme, Oregano, Salt, Black Pepper, Bay Leaves, Chicken Broth, Celery, Broccoli, Mozzarella Cheese, Shirataki Noodles, Red Pepper Flakes",
+    "is_active": true,
+    "description": "Dive into our High Protein Chicken Bolognese, featuring tender chicken simmered in a rich, savoury sauce served over shirataki noodles. Accompanied by fresh broccoli and a sprinkle of cheese, this hearty dish is a deliciously satisfying way to enjoy a classic favourite while boosting your protein intake!",
+    "product_id": "HMML0171",
+    "allergens": "Milk, Sulphites",
+    "product_category": "HEALTHY",
+    "price_after_discount": "16.03",
+    "category": "Nutritionist Approved",
+    "spice_level": "Mild",
+    "protien": "42.4g",
+    "fats": "10.8g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ITALIAN",
+    "sku": "HMML0171",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "High Protein Chicken Bolognese",
+    "side_title": "with Shirataki Noodles",
+    "sub_title": "Rich Italian comfort built for protein lovers",
+    "featured_text": "42g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "nutritionist-approved"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 36,
+    "formatted_collection_tags": [
+      {
+        "name": "nutritionist-approved",
+        "title": "Nutritionist Approved"
+      }
+    ],
+    "images": [
+      {
+        "id": 115,
+        "product_id": 194,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/High_Protein_Chicken_Bolognese.jpg",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 160,
+    "title": "Sesame Chicken with Edamame Noodles",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776479716_FLATLAY - PLATED - STYLED.png",
+    "total_price": "16.03",
+    "kcal": "447Kcal",
+    "carbs": "37.7g",
+    "nutrition_per_serving": {
+      "calories": "447Kcal",
+      "carbs": "37.7g",
+      "fat": "15.4g",
+      "protein": "41.7g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Chicken Breast, Shirataki Noodles, Sesame Oil, Soy Sauce, Vegetable Oil, Edamame Beans, Peanut Butter, Sriracha, Black Pepper, Garlic, Ginger, Honey, Vegetable Oyster Sauce, Broccoli, Carrots, Green Beans",
+    "is_active": true,
+    "description": "Enjoy our flavorful Sesame Chicken, served over light and springy shirataki noodles. Tossed with tender saut\u00e9ed vegetables and edamame, this dish is finished with a rich hoisin sauce for a perfect balance of sweet and savoury. A satisfying and nutritious meal with a delicious Asian-inspired twist!",
+    "product_id": "HMM00160",
+    "allergens": "Peanuts, Sesame, Soy, Sulphites, Wheat Gluten",
+    "product_category": "HEALTHY",
+    "price_after_discount": "16.03",
+    "category": "Nutritionist Approved",
+    "spice_level": "Mild",
+    "protien": "41.7g",
+    "fats": "15.4g",
+    "total_price_weekly": "13.75",
+    "price_after_discount_weekly": "13.75",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "ASIAN",
+    "sku": "HMHL0218",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Sesame Chicken",
+    "side_title": "with Edamame Noodles",
+    "sub_title": "Sweet savory sesame flavor with satisfying bite",
+    "featured_text": "42g protein",
+    "show_heating_details": true,
+    "collection_tags": [
+      "nutritionist-approved"
+    ],
+    "meal_type": [
+      "LUNCH-DINNER"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 37,
+    "formatted_collection_tags": [
+      {
+        "name": "nutritionist-approved",
+        "title": "Nutritionist Approved"
+      }
+    ],
+    "images": [
+      {
+        "id": 1617,
+        "product_id": 160,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776479716_FLATLAY - PLATED - STYLED.png",
+        "is_featured": true,
+        "sort_order": 0
+      },
+      {
+        "id": 1618,
+        "product_id": 160,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776479721_CLOSEUP 1 - PROTEIN.png",
+        "is_featured": false,
+        "sort_order": 1
+      },
+      {
+        "id": 1619,
+        "product_id": 160,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776479724_CLOSEUP 2 - SIDES.png",
+        "is_featured": false,
+        "sort_order": 2
+      },
+      {
+        "id": 1620,
+        "product_id": 160,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776479727_CLOSEUP 3 - VARIED.png",
+        "is_featured": false,
+        "sort_order": 3
       }
     ],
     "_internal": {
@@ -1323,13 +2765,75 @@
       "SANDWICH-WRAPS"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 17,
+    "sort_order": 38,
     "formatted_collection_tags": [],
     "images": [
       {
         "id": 1554,
         "product_id": 148,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Gourmet%20Chicken%20Sandwich.png",
+        "is_featured": true,
+        "sort_order": 0
+      }
+    ],
+    "_internal": {
+      "busy": false
+    }
+  },
+  {
+    "id": 32,
+    "title": "Honey Mustard Chicken Sandwich",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/HoneyMustardSandwich.jpg",
+    "total_price": "6.00",
+    "kcal": "430Kcal",
+    "carbs": "44g",
+    "nutrition_per_serving": {
+      "calories": "430Kcal",
+      "carbs": "44g",
+      "fat": "14g",
+      "protein": "34g",
+      "sodium": null,
+      "fiber": null,
+      "saturated_fat": null
+    },
+    "ingredients": "Ciabatta Sandwich Rolls, Chicken, Onion, Mayonnaise, Sugars (honey), Olive Oil, Lemon Juice, Paprika, Apple Cider Vinegar, Tahini (Sesame Seeds), Black Pepper, Garlic Powder, Tomatoes, Garlic, Onion Powder, Dill, Parsley, Mustard, Chives",
+    "is_active": true,
+    "description": "Savour our Honey Mustard Chicken Sandwich! Tender chicken on a ciabatta roll with sundried tomatoes and pepperoncini peppers, all topped with a tangy honey mustard sauce.",
+    "product_id": "HMP00029",
+    "allergens": "Milk, Egg, Wheat, Mustard, Sesame",
+    "product_category": "SANDWICHES_AND_WRAPS",
+    "price_after_discount": "6.00",
+    "category": "Sandwiches & Wraps",
+    "spice_level": "N/A",
+    "protien": "34g",
+    "fats": "14g",
+    "total_price_weekly": "6.00",
+    "price_after_discount_weekly": "6.00",
+    "tags": [],
+    "is_featured": false,
+    "cuisine": "WESTERN",
+    "sku": "IMSW0002",
+    "protein_source": "Chicken",
+    "sodium": null,
+    "fiber": null,
+    "saturated_fat": null,
+    "short_title": "Honey Mustard Chicken Sandwich",
+    "side_title": "in To-Go Box",
+    "sub_title": null,
+    "featured_text": "34g protein",
+    "show_heating_details": true,
+    "collection_tags": [],
+    "meal_type": [
+      "SANDWICH-WRAPS"
+    ],
+    "is_eligible_for_free_meals": false,
+    "sort_order": 39,
+    "formatted_collection_tags": [],
+    "images": [
+      {
+        "id": 1555,
+        "product_id": 32,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/HoneyMustardSandwich.jpg",
         "is_featured": true,
         "sort_order": 0
       }
@@ -1385,75 +2889,13 @@
       "SANDWICH-WRAPS"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 18,
+    "sort_order": 40,
     "formatted_collection_tags": [],
     "images": [
       {
         "id": 1556,
         "product_id": 34,
         "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Tandoori%20Chicken%20Sandwich_11zon.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 185,
-    "title": "Tandoori Chicken Wrap",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/WC-Tandoori-Chicken-Wrap-v1-@3x.png",
-    "total_price": "6.00",
-    "kcal": "500Kcal",
-    "carbs": "56g",
-    "nutrition_per_serving": {
-      "calories": "500Kcal",
-      "carbs": "56g",
-      "fat": "22g",
-      "protein": "21g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken, Tortillas, Red Cabbage, Red Peppers, Mayonnaise, Organic vinegar, Water, Salt, Calcium chloride, Organic mustard seed, Organic dehydrated onions, Organic dehydrated red bell peppers, Organic celery seed, Organic turmeric, Tomato paste, Mustard, Honey, Sriracha, Tandoori Spice, Mustard",
-    "is_active": true,
-    "description": "<p>Savor the bold flavors of our Tandoori Chicken Wrap! Tender chicken, spiced with tandoori seasoning, is wrapped in soft tortillas and paired with crunchy veggies and creamy sauce, for a flavorful, satisfying bite.</p>",
-    "product_id": "IMWR0088",
-    "allergens": "Milk, Egg, Wheat, Mustard",
-    "product_category": "SANDWICHES_AND_WRAPS",
-    "price_after_discount": "6.00",
-    "category": "Sandwiches & Wraps",
-    "spice_level": "N/A",
-    "protien": "21g",
-    "fats": "22g",
-    "total_price_weekly": "6.00",
-    "price_after_discount_weekly": "6.00",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "INDO-PAK",
-    "sku": "HMWR0008",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Tandoori Chicken Wrap",
-    "side_title": "in To-Go Box",
-    "sub_title": null,
-    "featured_text": "21g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "SANDWICH-WRAPS"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 19,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1585,
-        "product_id": 185,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/WC-Tandoori-Chicken-Wrap-v1-@3x.png",
         "is_featured": true,
         "sort_order": 0
       }
@@ -1509,7 +2951,7 @@
       "SANDWICH-WRAPS"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 20,
+    "sort_order": 41,
     "formatted_collection_tags": [],
     "images": [
       {
@@ -1571,7 +3013,7 @@
       "SANDWICH-WRAPS"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 21,
+    "sort_order": 42,
     "formatted_collection_tags": [],
     "images": [
       {
@@ -1601,1338 +3043,59 @@
     }
   },
   {
-    "id": 24,
-    "title": "(Keto) Khao Soi",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Khao%20Soi.jpg",
-    "total_price": "18.33",
-    "kcal": "443Kcal",
-    "carbs": "16.1g",
+    "id": 185,
+    "title": "Tandoori Chicken Wrap",
+    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/WC-Tandoori-Chicken-Wrap-v1-@3x.png",
+    "total_price": "6.00",
+    "kcal": "500Kcal",
+    "carbs": "56g",
     "nutrition_per_serving": {
-      "calories": "443Kcal",
-      "carbs": "16.1g",
-      "fat": "24.2g",
-      "protein": "39.8g",
+      "calories": "500Kcal",
+      "carbs": "56g",
+      "fat": "22g",
+      "protein": "21g",
       "sodium": null,
       "fiber": null,
       "saturated_fat": null
     },
-    "ingredients": "Chicken Breast, Ginger/Garlic Paste, Green Chilli, Coconut Milk, Vegetable Oil, Tomato, Onions, Garlic, Shiitake Noodles, Lime, Cumin, Chickpea Flour, Thai Curry Paste, Lemongrass",
+    "ingredients": "Chicken, Tortillas, Red Cabbage, Red Peppers, Mayonnaise, Organic vinegar, Water, Salt, Calcium chloride, Organic mustard seed, Organic dehydrated onions, Organic dehydrated red bell peppers, Organic celery seed, Organic turmeric, Tomato paste, Mustard, Honey, Sriracha, Tandoori Spice, Mustard",
     "is_active": true,
-    "description": "Creamy chicken cooked in a fragrant coconut milk curry served with shirataki noodles, tomato and onion salsa and garlic chili oil.",
-    "product_id": "HMP00021",
-    "allergens": "Soy",
-    "product_category": "KETO",
-    "price_after_discount": "18.33",
-    "category": "Keto",
-    "spice_level": "Medium",
-    "protien": "39.8g",
-    "fats": "24.2g",
-    "total_price_weekly": "15.75",
-    "price_after_discount_weekly": "15.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "HMKT0066",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "(Keto) Khao Soi",
-    "side_title": "with Shirataki Noodles",
-    "sub_title": "Thai curry comfort with bold creamy spice",
-    "featured_text": "40g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "keto"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 23,
-    "formatted_collection_tags": [
-      {
-        "name": "keto",
-        "title": "Keto"
-      }
-    ],
-    "images": [
-      {
-        "id": 1646,
-        "product_id": 24,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Khao%20Soi.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 22,
-    "title": "(Keto) Grilled Chicken Fajita Pasta",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Grilled%20Chicken%20Fajita%20Pasta.jpg",
-    "total_price": "18.33",
-    "kcal": "450Kcal",
-    "carbs": "19.6g",
-    "nutrition_per_serving": {
-      "calories": "450Kcal",
-      "carbs": "19.6g",
-      "fat": "22.7g",
-      "protein": "41.9g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken Breast, Shirataki Noodles, Onions, Garlic, Assorted Bell Peppers, Butter, Milk, Heavy Cream, Cream Cheese, Fajita Seasoning, Mozzarella Cheese, Xantham Gum",
-    "is_active": true,
-    "description": "Fajita seasoned grilled chicken served on top a bed of shirataki noodles with a fajita spiced cream sauce.",
-    "product_id": "HMP00019",
-    "allergens": "Milk",
-    "product_category": "KETO",
-    "price_after_discount": "18.33",
-    "category": "Keto",
-    "spice_level": "Medium",
-    "protien": "41.9g",
-    "fats": "22.7g",
-    "total_price_weekly": "15.75",
-    "price_after_discount_weekly": "15.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ITALIAN",
-    "sku": "HMKT0035",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Grilled Chicken Fajita Pasta",
-    "side_title": "with Shirataki Noodles",
-    "sub_title": "Creamy comfort with a satisfying finish",
-    "featured_text": "Comfort classic",
-    "show_heating_details": true,
-    "collection_tags": [
-      "keto"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 24,
-    "formatted_collection_tags": [
-      {
-        "name": "keto",
-        "title": "Keto"
-      }
-    ],
-    "images": [
-      {
-        "id": 46,
-        "product_id": 22,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/%28Keto%29%20Grilled%20Chicken%20Fajita%20Pasta.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 80,
-    "title": "(Keto) Butter Chicken with Cauliflower Pilaf",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776223333_FLATLAY - PLATED - STYLED.png",
-    "total_price": "18.33",
-    "kcal": "510Kcal",
-    "carbs": "18g",
-    "nutrition_per_serving": {
-      "calories": "510Kcal",
-      "carbs": "18g",
-      "fat": "29g",
-      "protein": "45g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken Breast, Onion, Olive Oil, Bay Leaves, Cloves, Black Cardamom, Green Cardamom, Mace, Cinnamon, Cumin, Fennel, Garlic, Ginger, Green Chili, Fenugreek, Melon Seeds, Tomatoes, Coriander, Cashews, Black Pepper, Red Chili Powder, Heavy Cream, Cauliflower, Turmeric, Green Peas, Curry Leaves",
-    "is_active": true,
-    "description": "Creamy butter chicken served with cauliflower and green pea pilaf.",
-    "product_id": "HMP00077",
-    "allergens": "Milk, Tree Nuts",
-    "product_category": "KETO",
-    "price_after_discount": "18.33",
-    "category": "Keto",
-    "spice_level": "Mild",
-    "protien": "45g",
-    "fats": "29g",
-    "total_price_weekly": "15.75",
-    "price_after_discount_weekly": "15.75",
+    "description": "<p>Savor the bold flavors of our Tandoori Chicken Wrap! Tender chicken, spiced with tandoori seasoning, is wrapped in soft tortillas and paired with crunchy veggies and creamy sauce, for a flavorful, satisfying bite.</p>",
+    "product_id": "IMWR0088",
+    "allergens": "Milk, Egg, Wheat, Mustard",
+    "product_category": "SANDWICHES_AND_WRAPS",
+    "price_after_discount": "6.00",
+    "category": "Sandwiches & Wraps",
+    "spice_level": "N/A",
+    "protien": "21g",
+    "fats": "22g",
+    "total_price_weekly": "6.00",
+    "price_after_discount_weekly": "6.00",
     "tags": [],
     "is_featured": false,
     "cuisine": "INDO-PAK",
-    "sku": "HMKT0030",
+    "sku": "HMWR0008",
     "protein_source": "Chicken",
     "sodium": null,
     "fiber": null,
     "saturated_fat": null,
-    "short_title": "Butter Chicken",
-    "side_title": "with Cauliflower Pilaf",
-    "sub_title": "Bold heat balanced with big flavor",
-    "featured_text": "45g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "keto"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 25,
-    "formatted_collection_tags": [
-      {
-        "name": "keto",
-        "title": "Keto"
-      }
-    ],
-    "images": [
-      {
-        "id": 900,
-        "product_id": 80,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776223333_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 901,
-        "product_id": 80,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776223336_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 902,
-        "product_id": 80,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776223340_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 903,
-        "product_id": 80,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776223381_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 23,
-    "title": "(Keto) Beef Lasagna",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889285_FLATLAY - PLATED - STYLED.png",
-    "total_price": "18.33",
-    "kcal": "510Kcal",
-    "carbs": "19g",
-    "nutrition_per_serving": {
-      "calories": "510Kcal",
-      "carbs": "19g",
-      "fat": "20g",
-      "protein": "52g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Ground Beef, Eggplant, Onions, Crushed Tomatoes, Tomato Paste, Italian Seasoning, Garlic, Olive Oil, Parsley, Basil, Mozzarella Cheese, Ricotta, Parmesan, Asparagus",
-    "is_active": true,
-    "description": "Eggplant layered with ground beef, marinara sauce, cheese and sauteed asparagus.",
-    "product_id": "HMP00020",
-    "allergens": "Eggs, Milk, Soy",
-    "product_category": "KETO",
-    "price_after_discount": "18.33",
-    "category": "Keto",
-    "spice_level": "Mild",
-    "protien": "52g",
-    "fats": "20g",
-    "total_price_weekly": "15.75",
-    "price_after_discount_weekly": "15.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ITALIAN",
-    "sku": "HMKT0041",
-    "protein_source": "Beef",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Beef Lasagna",
-    "side_title": "with Sauteed Asparagus",
-    "sub_title": "Italian comfort with cheesy savory depth",
-    "featured_text": "52g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "keto"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 26,
-    "formatted_collection_tags": [
-      {
-        "name": "keto",
-        "title": "Keto"
-      }
-    ],
-    "images": [
-      {
-        "id": 1191,
-        "product_id": 23,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889285_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1192,
-        "product_id": 23,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889293_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1193,
-        "product_id": 23,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889295_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1194,
-        "product_id": 23,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776889298_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 138,
-    "title": "Acai Bowl",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415894_FLATLAY - PLATED - STYLED.png",
-    "total_price": "8.50",
-    "kcal": "387Kcal",
-    "carbs": "60g",
-    "nutrition_per_serving": {
-      "calories": "387Kcal",
-      "carbs": "60g",
-      "fat": "16.8g",
-      "protein": "5.8g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Acai, Banana, Almonds, Coconut Flakes, Peanut Butter, Strawberries, Raspberries, Blueberries, Blackberries, Milk Chocolate",
-    "is_active": true,
-    "description": "Treat yourself to our refreshing Acai Bowl! Topped with crunchy almonds, coconut flakes, creamy peanut butter, fresh strawberries, and a sprinkle of chocolate chips, it's a deliciously satisfying and healthy snack.",
-    "product_id": "HMP00138",
-    "allergens": "Tree Nut, Peanut, Milk",
-    "product_category": "ALL_DAY_BREAKFAST",
-    "price_after_discount": "8.50",
-    "category": "Breakfast",
-    "spice_level": "N/A",
-    "protien": "5.8g",
-    "fats": "16.8g",
-    "total_price_weekly": "8.25",
-    "price_after_discount_weekly": "8.25",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "CONTINENTAL",
-    "sku": "IMSN0004",
-    "protein_source": null,
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Acai Bowl",
-    "side_title": "with Peanut Butter & Strawberries",
-    "sub_title": "A refreshing bowl bursting with berry goodness",
-    "featured_text": "Morning favorite",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "BREAKFAST"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 27,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 868,
-        "product_id": 138,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415894_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 869,
-        "product_id": 138,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415904_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 870,
-        "product_id": 138,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415907_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 871,
-        "product_id": 138,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776415909_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 173,
-    "title": "Moroccan Chicken with Couscous",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139120_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "609Kcal",
-    "carbs": "66.9g",
-    "nutrition_per_serving": {
-      "calories": "609Kcal",
-      "carbs": "66.9g",
-      "fat": "19.2g",
-      "protein": "43g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Chicken Breast, Vegetable Oil, Cumin, Paprika, Cinnamon, Ginger, Cloves, Garlic, Salt, Black Pepper, Cayenne, Couscous, Green Beans, Corn, Red Bell Peppers, Almonds, Walnuts, Lemon Juice, Olive Oil, Cumin, Red Pepper Flakes",
-    "is_active": true,
-    "description": "Experience the bold flavors of our Moroccan Chicken, served with fluffy couscous mixed with green beans, red bell pepper, and corn. Topped with slivered almonds and sweet pomegranate seeds for a touch of crunch and sweetness, and paired with a rich, smoky Muhammara sauce, this dish is a vibrant and satisfying taste of the Mediterranean.",
-    "product_id": "HMP00173",
-    "allergens": "Tree Nuts",
-    "product_category": "MAIN",
-    "price_after_discount": "16.03",
-    "category": "Mains",
-    "spice_level": "Mild",
-    "protien": "43g",
-    "fats": "19.2g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "MIDDLE EASTERN",
-    "sku": "HMHL0222",
-    "protein_source": "Chicken",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Moroccan Chicken",
-    "side_title": "with Couscous",
-    "sub_title": "Fresh vibrant flavors straight from the Mediterranean",
-    "featured_text": "43g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 28,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 923,
-        "product_id": 173,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139120_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 924,
-        "product_id": 173,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139128_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 925,
-        "product_id": 173,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139131_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 926,
-        "product_id": 173,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776139134_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 274,
-    "title": "Egg & Cheese Croissant with Hash",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776909454_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "800Kcal",
-    "carbs": "51.4g",
-    "nutrition_per_serving": {
-      "calories": "800Kcal",
-      "carbs": "51.4g",
-      "fat": "56g",
-      "protein": "22.6g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Croissant (Flour, Butter, Water), Cheddar Cheese, Eggs, Butter, Spinach, Salt, Black Pepper, Mayo, Chipotle Peppers, Lime",
-    "is_active": true,
-    "description": "<p>Layers of fluffy eggs, melted cheese, and fresh spinach tucked into a buttery croissant, finished with a kick of chipotle mayo and a side of crispy hash. Breakfast with attitude.</p>",
-    "product_id": null,
-    "allergens": "Wheat, Egg, Milk, Mustard",
-    "product_category": "ALL_DAY_BREAKFAST",
-    "price_after_discount": "16.03",
-    "category": "Breakfast",
-    "spice_level": "Mild",
-    "protien": "22.6g",
-    "fats": "56g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "HMML0108",
-    "protein_source": "Egg",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Egg & Cheese Croissant",
-    "side_title": "with Hash",
-    "sub_title": "Buttery breakfast comfort with a bold kick",
-    "featured_text": "Morning favorite",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "BREAKFAST"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 29,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1204,
-        "product_id": 274,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776909454_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1205,
-        "product_id": 274,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776909458_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1206,
-        "product_id": 274,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776909460_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1207,
-        "product_id": 274,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776909462_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 17,
-    "title": "High Protein Breakfast Bowl",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776910329_FLATLAY - PLATED - STYLED.png",
-    "total_price": "16.03",
-    "kcal": "714Kcal",
-    "carbs": "64g",
-    "nutrition_per_serving": {
-      "calories": "714Kcal",
-      "carbs": "64g",
-      "fat": "43g",
-      "protein": "34.3g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Eggs, Sausage, Mushrooms, Olive Oil, Seasoning, Navy Beans, Tomato, Coriander, Multi-grain Bread",
-    "is_active": true,
-    "description": "Hearty high protein breakfast bowl with scrambled eggs, sausage, sauteed mushrooms creamy baked beans and bread, garnished with coriander.",
-    "product_id": "HMP00014",
-    "allergens": "Egg, Wheat",
-    "product_category": "ALL_DAY_BREAKFAST",
-    "price_after_discount": "16.03",
-    "category": "Breakfast",
-    "spice_level": "Mild",
-    "protien": "34.3g",
-    "fats": "43g",
-    "total_price_weekly": "13.75",
-    "price_after_discount_weekly": "13.75",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "HMML0137",
-    "protein_source": "Egg, Beef",
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "High Protein Breakfast Bowl",
-    "side_title": "with Baked Beans & Bread",
-    "sub_title": "Creamy comfort with a satisfying finish",
-    "featured_text": "34g protein",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "BREAKFAST"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 30,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 1212,
-        "product_id": 17,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776910329_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1213,
-        "product_id": 17,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776910333_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1214,
-        "product_id": 17,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776910335_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1215,
-        "product_id": 17,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1776910337_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 176,
-    "title": "Tres Leches Pancakes",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Tres%20Leches%20Pancakes.jpg",
-    "total_price": "15.30",
-    "kcal": "440Kcal",
-    "carbs": "70g",
-    "nutrition_per_serving": {
-      "calories": "440Kcal",
-      "carbs": "70g",
-      "fat": "15g",
-      "protein": "5.7g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Buttermilk Pancakes, Cream Cheese, Heavy Cream, Vanilla Essence, Caramel, Strawberries, Eggs",
-    "is_active": true,
-    "description": "Savor the rich flavors of our Tres Leches Pancakes, topped with a smooth cream cheese glaze, a drizzle of sweet dulce de leche, and fresh strawberries. These fluffy pancakes bring together creamy and fruity goodness in every bite for a breakfast treat that feels like dessert!",
-    "product_id": "HMP00176",
-    "allergens": "Egg, Milk, Wheat",
-    "product_category": "ALL_DAY_BREAKFAST",
-    "price_after_discount": "15.30",
-    "category": "Breakfast",
-    "spice_level": "N/A",
-    "protien": "5.7g",
-    "fats": "15g",
-    "total_price_weekly": "13.25",
-    "price_after_discount_weekly": "13.25",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "BREAKFAST",
-    "sku": "HMML0166",
-    "protein_source": null,
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Tres Leches Pancakes",
-    "side_title": "with Dulce De Leche",
-    "sub_title": "Fluffy stack happiness in every bite",
-    "featured_text": "Morning favorite",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "BREAKFAST"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 31,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 369,
-        "product_id": 176,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/Tres%20Leches%20Pancakes.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 275,
-    "title": "Overnight Oats Mixed Berry",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/MixedBerryOvernightOats.jpg",
-    "total_price": "15.53",
-    "kcal": "0Kcal",
-    "carbs": "0g",
-    "nutrition_per_serving": {
-      "calories": "0Kcal",
-      "carbs": "0g",
-      "fat": "0g",
-      "protein": "0g",
-      "sodium": null,
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Milk, Oats, Honey, Chia Seeds, Yogurt, Blueberries, Blackberries, Raspberries, Maple Syrup, Vanilla Extract, Granola",
-    "is_active": true,
-    "description": "Start your fast off berryliciously with Overnight Oats Mixed Berry! This tasty treat contains all the nourishment you need for a powerful start to your fast \u2013 oats for sustained energy, and mixed berries for an antioxidant boost. So why hit snooze when you can get your morning oats with a burst of berry flavor?!",
-    "product_id": null,
-    "allergens": "Wheat, Milk, Tree Nuts",
-    "product_category": "ALL_DAY_BREAKFAST",
-    "price_after_discount": "15.53",
-    "category": "Breakfast",
-    "spice_level": "Medium",
-    "protien": "0g",
-    "fats": "0g",
-    "total_price_weekly": "15.53",
-    "price_after_discount_weekly": "15.53",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "Breakfast Jars",
-    "sku": "HMML0112",
-    "protein_source": null,
-    "sodium": null,
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Overnight Oats Mixed Berry",
-    "side_title": null,
-    "sub_title": "Creamy grab and go fuel for busy mornings",
-    "featured_text": "Morning favorite",
-    "show_heating_details": true,
-    "collection_tags": [],
-    "meal_type": [
-      "BREAKFAST"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 32,
-    "formatted_collection_tags": [],
-    "images": [
-      {
-        "id": 370,
-        "product_id": 275,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/MixedBerryOvernightOats.jpg",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 402,
-    "title": "Caribbean Chicken with Garlic Green Beans",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1777499435_FLATLAY - PLATED - STYLED.png",
-    "total_price": "18.00",
-    "kcal": "520Kcal",
-    "carbs": "54g",
-    "nutrition_per_serving": {
-      "calories": "520Kcal",
-      "carbs": "54g",
-      "fat": "19g",
-      "protein": "36g",
-      "sodium": "490mg",
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Potatoes, Whole Milk, Cream, Butter, Salt, Garlic Powder, White Pepper, Chicken Breast, Olive Oil, Lime, Soy Sauce, Honey, Allspice, Garlic, Onion Powder, Nutmeg, Cayenne, Green Beans, Coconut Milk, Tomatoes, Red Peppers, Onion, Carrots, Coconut Oil, Scallions, Thyme, Curry Powder, Ginger, Paprika, Cilantro, Black Pepper, Scotch Bonnet Peppers",
-    "is_active": true,
-    "description": "<p>Juicy Caribbean-seasoned chicken paired with garlic green beans and smooth mashed potatoes, finished with a bright, island-inspired sauce</p>",
-    "product_id": null,
-    "allergens": "Milk, Soy",
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Medium",
-    "protien": "36g",
-    "fats": "19g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "CONTINENTAL",
-    "sku": "IMML0023",
-    "protein_source": "Chicken",
-    "sodium": "490mg",
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Caribbean Chicken",
-    "side_title": "with Garlic Green Beans",
+    "short_title": "Tandoori Chicken Wrap",
+    "side_title": "in To-Go Box",
     "sub_title": null,
-    "featured_text": "36g protein",
+    "featured_text": "21g protein",
     "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
+    "collection_tags": [],
     "meal_type": [
-      "LUNCH-DINNER"
+      "SANDWICH-WRAPS"
     ],
     "is_eligible_for_free_meals": false,
-    "sort_order": 33,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
+    "sort_order": 43,
+    "formatted_collection_tags": [],
     "images": [
       {
-        "id": 1355,
-        "product_id": 402,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1777499435_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1356,
-        "product_id": 402,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1777499438_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1357,
-        "product_id": 402,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1777499440_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1358,
-        "product_id": 402,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1777499442_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 326,
-    "title": "Peri-Peri Chicken with Roasted Sweet Potato and Corn Salsa",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775685425_2FLATLAY - PLATED - STYLED.png",
-    "total_price": "18.00",
-    "kcal": "530Kcal",
-    "carbs": "60g",
-    "nutrition_per_serving": {
-      "calories": "530Kcal",
-      "carbs": "60g",
-      "fat": "10g",
-      "protein": "53g",
-      "sodium": "600mg",
-      "fiber": "9g",
-      "saturated_fat": null
-    },
-    "ingredients": "Sweet Potato, Olive Oil, Chicken Breast, Paprika, Garlic Powder, Onion Powder, Salt, Cayenne Pepper, Black Pepper, Brown Sugar, Chili Powder, Cumin,  Lemon Pepper Seasoning, Ground Ginger, Cardamom, Cinnamon, Cloves, Nutmeg, Corn, Onion, Jalapeno, Salt, Greek Yogurt, Whole Milk, Lemon, Lime, Cilantro, Taco Seasoning",
-    "is_active": true,
-    "description": "<p>Zesty peri peri chicken served with roasted sweet potato and a fresh corn salsa. Finished with a cool cilantro ranch, it delivers a vibrant balance of heat, sweetness, and creamy freshness.</p>",
-    "product_id": null,
-    "allergens": "Milk, Wheat, Soy",
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Mild",
-    "protien": "53g",
-    "fats": "10g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "IMML0035",
-    "protein_source": "Chicken",
-    "sodium": "600mg",
-    "fiber": "9g",
-    "saturated_fat": null,
-    "short_title": "Peri-Peri Chicken",
-    "side_title": "with Roasted Sweet Potato and Corn Salsa",
-    "sub_title": "Bright peri flavors with a smoky finish",
-    "featured_text": "53g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 34,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
-    "images": [
-      {
-        "id": 1524,
-        "product_id": 326,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775685425_2FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 1525,
-        "product_id": 326,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775685428_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 1526,
-        "product_id": 326,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775685431_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 1527,
-        "product_id": 326,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775685434_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 378,
-    "title": "Cajun Chicken Bowl",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763510_2FLATLAY - PLATED - STYLED.png",
-    "total_price": "18.00",
-    "kcal": "450Kcal",
-    "carbs": "67g",
-    "nutrition_per_serving": {
-      "calories": "450Kcal",
-      "carbs": "67g",
-      "fat": "8g",
-      "protein": "32g",
-      "sodium": "630mg",
-      "fiber": "9g",
-      "saturated_fat": null
-    },
-    "ingredients": "Potatoes, Olive Oil, Salt, Boneless Chicken Breast, Butter, Honey, Cajun Seasoning, Cilantro, Red Pepper, Yellow Pepper, White Onion, Tomatoes, Parsley, Roasted Peppers, Water, Sriracha",
-    "is_active": true,
-    "description": "<p>Juicy Cajun-seasoned chicken with vibrant roasted peppers, served with hearty potatoes and a tangy tomato chutney. A bold, flavorful bowl with layered spice and savory depth.</p>",
-    "product_id": null,
-    "allergens": "Milk",
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Mild",
-    "protien": "32g",
-    "fats": "8g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "MEXICAN",
-    "sku": "IMML0033",
-    "protein_source": "Chicken",
-    "sodium": "630mg",
-    "fiber": "9g",
-    "saturated_fat": null,
-    "short_title": "Cajun Chicken Bowl",
-    "side_title": "with Potatoes & Tomato Chutney",
-    "sub_title": "Vibrant and balanced dish for any-day",
-    "featured_text": "32g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 35,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
-    "images": [
-      {
-        "id": 761,
-        "product_id": 378,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763510_2FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 762,
-        "product_id": 378,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763513_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 763,
-        "product_id": 378,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763516_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 764,
-        "product_id": 378,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775763551_2CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 329,
-    "title": "Sweet and Spicy Korean Beef Bulgogi with Saut\u00e9ed Bok Choy and Garlic Soy Noodles",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775686190_FLATLAY - PLATED - STYLED.png",
-    "total_price": "18.00",
-    "kcal": "340Kcal",
-    "carbs": "13g",
-    "nutrition_per_serving": {
-      "calories": "340Kcal",
-      "carbs": "13g",
-      "fat": "14g",
-      "protein": "35g",
-      "sodium": "670mg",
-      "fiber": "5g",
-      "saturated_fat": null
-    },
-    "ingredients": "Boneless Beef, Soy Sauce, Rice Vinegar, Corn Starch, Water, Red Chili Powder, Soybean Paste, Brown Sugar, Garlic, Black Pepper, Shirataki Noodles, Garlic, Sesame Oil, Soy Sauce, Bokchoy, Sesame Seeds, Green Onion",
-    "is_active": true,
-    "description": "<p>Thinly sliced beef bulgogi with garlicky soy noodles and saut\u00e9ed bok choy. A sweet-heat balance with bold umami and light, satisfying freshness.</p>",
-    "product_id": null,
-    "allergens": "Wheat, Soy, Sesame",
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Mild",
-    "protien": "35g",
-    "fats": "14g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "IMML0040",
-    "protein_source": "Beef",
-    "sodium": "670mg",
-    "fiber": "5g",
-    "saturated_fat": null,
-    "short_title": "Sweet and Spicy Korean Beef Bulgogi",
-    "side_title": "with Saut\u00e9ed Bok Choy and Garlic Soy Noodles",
-    "sub_title": "Sweet heat and umami done the Korean way",
-    "featured_text": "35g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 36,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
-    "images": [
-      {
-        "id": 951,
-        "product_id": 329,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775686190_FLATLAY - PLATED - STYLED.png",
-        "is_featured": true,
-        "sort_order": 0
-      },
-      {
-        "id": 952,
-        "product_id": 329,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775686193_CLOSEUP 1 - PROTEIN.png",
-        "is_featured": false,
-        "sort_order": 1
-      },
-      {
-        "id": 953,
-        "product_id": 329,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775686198_CLOSEUP 2 - SIDES.png",
-        "is_featured": false,
-        "sort_order": 2
-      },
-      {
-        "id": 954,
-        "product_id": 329,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1775686201_CLOSEUP 3 - VARIED.png",
-        "is_featured": false,
-        "sort_order": 3
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 399,
-    "title": "Garlic Butter Steak Bites with Roasted Broccoli and Mixed Quinoa",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1782865151_FLATLAY - PLATED - STYLED 1.png",
-    "total_price": "18.00",
-    "kcal": "640Kcal",
-    "carbs": "53g",
-    "nutrition_per_serving": {
-      "calories": "640Kcal",
-      "carbs": "53g",
-      "fat": "22g",
-      "protein": "56g",
-      "sodium": "500mg",
-      "fiber": null,
-      "saturated_fat": null
-    },
-    "ingredients": "Tri Colour Quinoa, Steak, Garlic, Butter, Parsley, Salt, Black Pepper, Broccoli, Olive Oil",
-    "is_active": true,
-    "description": "<p>Tender garlic butter\u2013seared steak bites served with herb-roasted broccoli and fluffy tricolour quinoa, finished with fresh parsley and cracked black pepper.</p>",
-    "product_id": null,
-    "allergens": null,
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Mild",
-    "protien": "56g",
-    "fats": "22g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "IMML0030",
-    "protein_source": "Beef",
-    "sodium": "500mg",
-    "fiber": null,
-    "saturated_fat": null,
-    "short_title": "Garlic Butter Steak Bites",
-    "side_title": "with Roasted Broccoli and Mixed Quinoa",
-    "sub_title": null,
-    "featured_text": "56g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 37,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
-    "images": [
-      {
-        "id": 1544,
-        "product_id": 399,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1782865151_FLATLAY - PLATED - STYLED 1.png",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 381,
-    "title": "Lemon Pepper Shrimp with Fried Brown Rice & Asian Veggies",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1794870260_FLATLAY - PLATED - STYLED (5).png",
-    "total_price": "18.00",
-    "kcal": "660Kcal",
-    "carbs": "65g",
-    "nutrition_per_serving": {
-      "calories": "660Kcal",
-      "carbs": "65g",
-      "fat": "23g",
-      "protein": "51g",
-      "sodium": "1080mg",
-      "fiber": "10g",
-      "saturated_fat": null
-    },
-    "ingredients": "Brown Rice, Egg, Carrots, Onion, Red Peppers, Green Peppers, Scallions, Soy Sauce, Olive Oil,  Shrimp, Parsley, Garlic, Lemon Juice, Butter, Salt, Lemon Peel, Black Pepper, Green Snap Beans, Broccoli, Water chestnuts, Carrots, Kale, Sesame Oil, Ginger, Cayenne Pepper",
-    "is_active": true,
-    "description": "<p>Zesty lemon-pepper shrimp with colorful Asian vegetables and savory fried brown rice. A light yet flavorful bowl with bright citrus notes and satisfying umami depth.</p>",
-    "product_id": null,
-    "allergens": "Egg, Shrimp, Wheat, Soy, Sesame, Sulfites, Milk",
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Mild",
-    "protien": "51g",
-    "fats": "23g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "ASIAN",
-    "sku": "IMML0037",
-    "protein_source": "Seafood",
-    "sodium": "1080mg",
-    "fiber": "10g",
-    "saturated_fat": null,
-    "short_title": "Lemon Pepper Shrimp",
-    "side_title": "with Fried Brown Rice & Asian Veggies",
-    "sub_title": "Bright zesty flavor that wakes up every bite",
-    "featured_text": "51g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 38,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
-    "images": [
-      {
-        "id": 1642,
-        "product_id": 381,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1794870260_FLATLAY - PLATED - STYLED (5).png",
-        "is_featured": true,
-        "sort_order": 0
-      }
-    ],
-    "_internal": {
-      "busy": false
-    }
-  },
-  {
-    "id": 380,
-    "title": "Honey Glazed Salmon with Couscous, Grilled Asparagus and Mushroom",
-    "image": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1782866448_FLATLAY - PLATED - STYLED 2.png",
-    "total_price": "18.00",
-    "kcal": "670Kcal",
-    "carbs": "64g",
-    "nutrition_per_serving": {
-      "calories": "670Kcal",
-      "carbs": "64g",
-      "fat": "27g",
-      "protein": "44g",
-      "sodium": "730mg",
-      "fiber": "6g",
-      "saturated_fat": null
-    },
-    "ingredients": "Couscous, Salmon, Olive Oil, Soy Sauce, Green Onions, Honey, Lemon Juice, Garlic, Asparagus, Salt, Mushrooms",
-    "is_active": true,
-    "description": "<p>Succulent honey-glazed salmon served over delicate couscous, paired with char-grilled asparagus and mushrooms. A refined balance of sweet, smoky, and savory notes in an elegant, nourishing dish.</p>",
-    "product_id": null,
-    "allergens": "Fish, Wheat, Soy, Sulfites",
-    "product_category": "PROTEINPLUS",
-    "price_after_discount": "18.00",
-    "category": "Protein Plus",
-    "spice_level": "Medium",
-    "protien": "44g",
-    "fats": "27g",
-    "total_price_weekly": "15.30",
-    "price_after_discount_weekly": "15.30",
-    "tags": [],
-    "is_featured": false,
-    "cuisine": "WESTERN",
-    "sku": "IMML0027",
-    "protein_source": "Fish",
-    "sodium": "730mg",
-    "fiber": "6g",
-    "saturated_fat": null,
-    "short_title": "Honey Glazed Salmon",
-    "side_title": "with Couscous, Grilled Asparagus and Mushroom",
-    "sub_title": "Smoky savory goodness done right",
-    "featured_text": "44g protein",
-    "show_heating_details": true,
-    "collection_tags": [
-      "protein-plus"
-    ],
-    "meal_type": [
-      "LUNCH-DINNER"
-    ],
-    "is_eligible_for_free_meals": false,
-    "sort_order": 39,
-    "formatted_collection_tags": [
-      {
-        "name": "protein-plus",
-        "title": "Protein Plus"
-      }
-    ],
-    "images": [
-      {
-        "id": 1547,
-        "product_id": 380,
-        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/1782866448_FLATLAY - PLATED - STYLED 2.png",
+        "id": 1585,
+        "product_id": 185,
+        "image_url": "https://halalmeals-products.s3.ca-central-1.amazonaws.com/WC-Tandoori-Chicken-Wrap-v1-@3x.png",
         "is_featured": true,
         "sort_order": 0
       }
